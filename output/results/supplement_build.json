@@ -1,0 +1,24 @@
+{
+  "target": "supplement",
+  "pdf": "output/pdfs/supplement.pdf",
+  "pdf_sha256": "75dc46944d0d90d301b971e9fbb8312ccb3be5410ef440faeadcc3b1026fb210",
+  "source_sha256": {
+    "output/figures/udmd_fig_projection.pdf": "af116fead0bfdb8ab49d161eaf893081c4d7737332bf01f1e81fb9f7ea6ffe25",
+    "output/figures/udmd_old_filtered_paths.pdf": "ae3bcba6d0eb9cf80721712cd2e2a972a4c11f0e4379be1ce42188169ac69f01",
+    "output/tables/exact_examples.tex": "aeaea9fa0a4397a9a0a554caf9b3912f6126c76898974e9cb33af4a45af97736",
+    "output/tables/udmd_brownian_lag_rows.tex": "cd2df36f7b2dfe3be68c81fa4931696b758907d77e272caa9d551c033398d9e3",
+    "output/tables/udmd_brownian_terminal_rows.tex": "7dd203dbb38aed3965a1aaee72c6ae23032ca812022e90b1ae2f538bb952c22b",
+    "output/tables/udmd_finite_amplitude_rows.tex": "ed59bb0dcb5a3fcaa1de053c0cc5aa5bb200bdf0c265fbe165a51a21e9f5c946",
+    "output/tables/udmd_numerical_macros.tex": "4f3da93542ff982f5cf490826e71628e4a40643914471e79b62ab015812d9603",
+    "tex/authors.tex": "fb15020d68387ddb6fabdc362aa06f17c6e08f4206e9edc2fbbea4dee8e49be8",
+    "tex/supplement-filtering.tex": "b826cfbdccf4934e48f386ea305102eba598a069ddf0d91cb1982dcbca64eacd",
+    "tex/supplement-numerics.tex": "e4e56f069ebdc2f6b3358d2b3d3a9dbac3e8101fab784c6c71efc7ad90bf913f",
+    "tex/supplement.tex": "2ac21b41aed6d86f311a5fb2771a17aec1737888ce6d06208cfb2998a3c02536",
+    "tex/udmd-style.tex": "73ef20a4eb1482b4f426911ad9f4562e993e5ee9ecc77ce1e16b84d060cd5bbd",
+    "tex/udmd.bib": "274ffb13fd77e413fdacae8dd9efee389ed0369afb58bda11039f631f2698cf8",
+    "tex/vendor/interact/interact.cls": "d9603354ce657c9994fd76dbe0b1e539c22d674aad4bc82492b06d94b7cea0b0",
+    "tex/vendor/interact/tfq.bst": "202b497cf88e1907edf65f9050c9f87df44616c396e0b555d35318244bb7f095"
+  },
+  "warnings": [],
+  "overfull_hbox_points": []
+}

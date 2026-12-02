@@ -1,0 +1,249 @@
+\section{Exact examples and numerical illustrations}
+\label{sec:supp-numerics}
+
+The finite examples below separate the two cost-jump conditions, the
+strong-submartingale property and uniformity. A Monte Carlo experiment then
+illustrates projection and compensation over repeated information updates.
+A separate Brownian--Poisson experiment studies conditioning on a scalar
+observation with a positive reporting delay. All inputs are synthetic; no
+market or private data are required. The code, configurations and generated
+tables are supplied with this supplement in the public repository.
+
+\subsection{Exact finite-state diagnostics}
+\label{sec:supp-exact}
+
+The program \texttt{src/udmd/exact\_examples.py} enumerates the relevant
+states using rational arithmetic. It checks adaptation, the balance
+$Y+C=y_0+J$, the identity $C={}^oC^+-K$, and conditional increments on every
+information atom. For these finite models, the processes are constant
+between the displayed information updates. Thus the conditional
+inequalities give their strong stopping-time properties, with no Monte
+Carlo error. Table~\ref{tab:supp-exact} displays three representative paths
+from the examples in the main paper.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Exact original-time cost values. In each row the sum of the last
+two columns is the nonnegative lifted cost jump.}
+\label{tab:supp-exact}
+\input{output/tables/exact_examples.tex}
+\end{table}
+
+In the first row, the price is
+$X_t=(\xi-1)\mathbf1_{\{t>1\}}$, with $\xi=0,2$ equally likely and
+unobserved at time $1$. The selected lifted cost
+$C^+_t=\xi\mathbf1_{\{t\ge1\}}$ produces the projected cost
+$(C_{1-},C_1,C_{1+})=(0,1,\xi)$; the row shows $\xi=0$.
+The original cost is a strong submartingale and has a negative right jump.
+In the second row, $X=0$, $C^+=\mathbf1_{[1,2]}$, and the original value
+is $1$ before time $1$, $1+\xi$ at time $1$, and zero afterwards, where
+$\xi=\pm1$ is revealed at time $1$. The row shows $\xi=1$:
+$K_1=2$ forces $C_1=-1$, although $C^+$ itself is already optional and
+increasing. These are different causes of failure of the two inequalities.
+The submartingale property is verified by conditional expectations; a
+nonnegative sum of jumps alone would not establish it.
+
+For the third row take $\xi\in\{-1,0,1\}$ with
+$Q_q(\xi=-1,0,1)=(q,1-2q,q)$, $0<q<1/2$, and reveal $\xi$ immediately
+after time $1$. Set $X_t=\xi\mathbf1_{\{t>1\}}$,
+$C_t=(1+\xi^2)\mathbf1_{\{t>1\}}$, and $Y=3+X-C$.
+The row shows $\xi=0$. At time $1$,
+\[
+ ({}^{o,Q_q}C^+)_1=K^{Q_q}_1=1+2q,
+ \qquad C_1=0.
+\]
+Thus the projected terms depend on the probability, whereas their
+difference and the strategy $\varphi=1$ are common to the whole family.
+The program checks $q=1/8,1/4,3/8$ exactly; the displayed formula proves
+the cancellation for every $q$ in the stated interval. It also checks the
+same balance under the reference probabilities $(1/4,1/4,1/2)$, where
+$X$ is not a martingale. This illustrates uniformity of the representation
+without claiming uniformity of martingale properties.
+
+The output also enumerates Example~\ref{ex:supp-delayed-observation}:
+the projected accumulated cost takes values $(0,1,\xi)$ over the three
+observation stages, while its increasing compensator takes values
+$(0,1,1)$ and the martingale takes values $(0,0,\xi-1)$.
+This checks the compensation identity and the resulting representation
+through the observed innovation when that innovation is a tradable price.
+It does not infer tradability from the filtering identity.
+
+\subsection{Repeated projection and compensation}
+\label{sec:supp-finite}
+
+Fix $0<t_1<\cdots<t_m<T$. Let $S_j$ be independent random variables taking
+the values $-1$ and $1$ with probability $1/2$, and let
+$\varepsilon_j$ be independent uniform variables on $[-a,a]$, also
+independent of the $S_j$. Put
+\[
+ \mathcal F_t=\sigma(S_j:t_j\le t;\ \varepsilon_j:t_j<t),\qquad
+ q_j=q_0+q_1S_j,\qquad q_0>|q_1|+a.
+\]
+The signal is observed at $t_j$ and its innovation immediately afterwards.
+The lifted increasing process and its original optional projection are
+\[
+ C^+_t=\sum_{t_j\le t}(q_j-\varepsilon_j),\qquad
+ D_t=\sum_{t_j\le t}q_j-\sum_{t_j<t}\varepsilon_j.
+\]
+At an event, $\Delta D_{t_j}=q_j>0$ and
+$\Delta^+D_{t_j}=-\varepsilon_j$. Thus $D$ is a strong submartingale
+whose paths may decrease. This example concerns projection of an
+increasing process; no trading representation is needed for these identities.
+
+Its compensated representation is explicit:
+\[
+ D=N+A^C,\qquad
+ A^C_t=q_0\#\{j:t_j\le t\},\qquad
+ N_t=q_1\sum_{t_j\le t}S_j-\sum_{t_j<t}\varepsilon_j.
+\]
+Here $A^C$ is predictable increasing and $N$ is a closed optional
+martingale. There is also the representation
+$D=A^{\mathrm{obs}}+R$, where
+$A^{\mathrm{obs}}_t=\sum_{t_j\le t}q_j$ is optional increasing and
+$R_t=-\sum_{t_j<t}\varepsilon_j$ contains only the right-information
+innovations. When $a=0$, $R=0$ and $D=C^+$ is increasing, but $N$ remains
+nonzero if $q_1\ne0$. Increasingness and vanishing of the canonical
+martingale term are therefore distinct.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.88\textwidth]{output/figures/udmd_fig_projection.pdf}
+\caption{A fixed illustrative path with $q_0=0.6$, $q_1=0.15$ and
+$a=0.25$. Offsets show $t_j-$, $t_j$, $t_j+$, not elapsed time.
+The projected process can fall across the right-information update,
+although the lifted process increases. The input values are saved in
+\texttt{projection\_schematic\_inputs.csv}.}
+\label{fig:supp-projection}
+\end{figure}
+
+The Monte Carlo run uses $m=20$, $t_j=j/m$, $T>1$, $q_0=0.6$,
+$q_1=0.15$, $100{,}000$ paths and seed $20260927$.
+For $a>0$, the exact identities are
+\[
+ \mathbb E[\max(-\Delta^+D_{t_j},0)]=a/4,
+ \qquad \operatorname{Var}(N_{1+})=m(q_1^2+a^2/3).
+\]
+The probability of at least one downward right jump is $1-2^{-m}$.
+At $a=0.25$, the observed negative-right-jump frequency is
+$\UDMDNegativeRightPct\%$, and $\UDMDNonmonotonePct\%$ of paths have
+at least one downward right jump. The same standardized innovations are
+reused across amplitudes in Table~\ref{tab:supp-amplitude}.
+These frequencies illustrate exact properties already established by the model.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Finite-event amplitude study. MC denotes Monte Carlo; SD is
+across-path standard deviation. The exact SD is
+$\sqrt{m(q_1^2+a^2/3)}$.}
+\label{tab:supp-amplitude}
+\input{output/tables/udmd_finite_amplitude_rows.tex}
+\end{table}
+
+\subsection{Scalar observations with a reporting delay}
+\label{sec:supp-state}
+
+This separate experiment concerns the information contained in a single
+current observation. Let $W,B$ be independent Brownian motions and let
+$J$ be an independent Poisson process of intensity $\lambda$. Define
+\[
+ Y_1=100\exp\{\rho W_1+\sqrt{1-\rho^2}B_1-1/2\},\qquad
+ X_t^r=100\exp\{W_t+\gamma J_t-t/2-\lambda(e^\gamma-1)t\}.
+\]
+Here $\gamma$ is the log-jump size and $r$ labels current observations.
+A positive reporting delay $\delta$ gives
+\[
+ X_t^\delta=100\exp\{W_t+\gamma J_{(t-\delta)^+}
+                         -t/2-\lambda(e^\gamma-1)t\}.
+\]
+In particular,
+$\mathbb E X_t^r=\mathbb E Y_1=100$, whereas
+$\mathbb E X_t^\delta
+=100\exp\{-\lambda(e^\gamma-1)\min(t,\delta)\}$.
+Reading the count at the preceding grid point imposes a positive delay;
+it is not the exact left-limit convention $J_{t-}$.
+
+For $u=t$ or $u=(t-\delta)^+$, write $\ell=W_t+\gamma J_u$.
+The scalar conditional value is
+\begin{equation}\label{eq:supp-state-value}
+ v(t,\ell;u)=100e^{-\rho^2t/2}
+ \frac{\sum_{k\ge0}w_k(\ell;t,u)e^{\rho(\ell-\gamma k)}}
+      {\sum_{k\ge0}w_k(\ell;t,u)},\qquad
+ w_k=e^{-\lambda u}\frac{(\lambda u)^k}{k!}
+              e^{-(\ell-\gamma k)^2/(2t)}.
+\end{equation}
+At $u=0$ the count is zero, and at $t=0$ the value is $100$.
+The formula conditions on the current scalar state, not on its observation
+history. With exact continuous observation of the entire price path, the
+reported jumps and $W_t$ are observable under either reporting rule;
+the corresponding full-history conditional value is
+$100\exp\{\rho W_t-\rho^2t/2\}$.
+Consequently this experiment does not simulate the optional projection
+onto that full observation filtration, and its discrepancies are not the
+value correction $K$ in the main theorem.
+
+We simulate $20{,}000$ paths on $1{,}000$ intervals with
+$\lambda=5$, $\gamma=0.25$, $\rho=0.5$, and seed $20260928$.
+Conditional values are evaluated at $101$ equally spaced times.
+The sums in \eqref{eq:supp-state-value} are computed with log-sum-exp
+arithmetic, using a Poisson prior-tail cutoff of $10^{-14}$ plus five
+extra terms. Comparing with the first $100$ terms on $1{,}000$ sampled
+states at four positive times gives maximum normalized difference
+$\UDMDTruncationError$. This sample check is not a uniform bound on
+posterior error at arbitrary states.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Terminal means for current and delayed observations,
+$\delta=0.001$. SE is the standard error of the Monte Carlo mean.}
+\label{tab:supp-terminal}
+\input{output/tables/udmd_brownian_terminal_rows.tex}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Absolute paired scalar-value difference at $t=1$ for decreasing
+reporting lags. SE measures Monte Carlo sampling variability.}
+\label{tab:supp-lag}
+\input{output/tables/udmd_brownian_lag_rows.tex}
+\end{table}
+
+Table~\ref{tab:supp-lag} shows smaller mean discrepancies at smaller
+reporting lags. This is a finite-delay comparison at deterministic times;
+it does not establish convergence of a trading strategy or resolve the
+original-time endpoint problem. The finite-event model isolates that
+problem directly. Figure~\ref{fig:supp-state-path} contrasts the scalar
+conditional values with the full-history benchmark on one simulated path.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.86\textwidth]{output/figures/udmd_old_filtered_paths.pdf}
+\caption{Conditional values on simulated path $7$. A reporting lag of
+$0.01$ makes the scalar-state discrepancy visible. The dotted curve is
+the conditional value given the full continuous observation history,
+not the terminal payoff.}
+\label{fig:supp-state-path}
+\end{figure}
+
+The repository also reports ensemble regression coefficients
+$\beta_i=\operatorname{Cov}(\Delta v_i,\Delta X_i)/
+\operatorname{Var}(\Delta X_i)$ at the evaluation interval $0.01$.
+They describe unconditional increment co-movement across paths.
+They do not condition on the information of an individual trader and
+are not an adapted replication strategy or a test of integral representability.
+
+\subsection{Reproduction and scope}
+
+From the repository root, \texttt{make numerics} runs the canonical
+experiments, the exact examples and the $71$-cell numerical reference
+comparison. \texttt{make test} runs the analytic software checks;
+\texttt{make smoke} writes a smaller execution check to
+\texttt{output/smoke}, leaving the canonical outputs intact.
+The configurations are in \texttt{data/configs}; no external dataset is
+needed. The driver \texttt{src/reproduce.py} writes figures to
+\texttt{output/figures}, CSV and LaTeX tables to \texttt{output/tables},
+and results, configuration and source/output hashes to
+\texttt{output/results}. Full simulated arrays are regenerated from the
+recorded seeds rather than distributed as data.
+The numerical agreement checks reproducibility and illustrates the
+conditional-versus-pathwise distinction; it does not prove the general
+decomposition theorem or establish that a filtered martingale is tradable.

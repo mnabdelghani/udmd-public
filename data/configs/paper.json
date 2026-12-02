@@ -1,0 +1,5 @@
+{
+  "profile": "paper",
+  "finite_event": {"seed": 20260927, "paths": 100000, "events": 20, "q0": 0.6, "q1": 0.15, "a": 0.25},
+  "brownian_poisson": {"seed": 20260928, "paths": 20000, "steps": 1000, "lambda": 5.0, "gamma": 0.25, "rho": 0.5}
+}

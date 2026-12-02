@@ -1,0 +1,28 @@
+\documentclass[suppldata]{interact}
+\input{udmd-style}
+\usepackage{booktabs}
+\input{output/tables/udmd_numerical_macros.tex}
+\renewcommand{\thesection}{S\arabic{section}}
+\numberwithin{equation}{section}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\hypersetup{pdftitle={Supplement: filtering and numerical illustrations for the uniform Doob--Meyer decomposition},pdfauthor={Mohamed Abdelghani and Alexander Melnikov},pdfsubject={Supplementary material to the UDMD projection note}}
+\begin{document}
+\title{Supplement to ``A Note on the Uniform Doob--Meyer Decomposition of Optional Supermartingales'': filtering and numerical illustrations}
+\input{authors}
+\maketitle
+\begin{abstract}
+This supplement explains conditional estimation after reducing information, including the martingale contribution created by projecting a cost process. It distinguishes the resulting probabilistic decomposition from representation through an observed trading integral. Exact finite-state calculations and synthetic simulations illustrate the cost-jump conditions, the value correction, and the effect of incomplete observations. The experiments illustrate stated identities and assumptions; they do not prove general existence or market completeness.
+\end{abstract}
+
+The main note is available as \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf}{\texttt{Abdelghani\_Melnikov\_2026\_UDMD\_short.pdf}}. The source code, configurations and generated results for this supplement are available at \url{https://github.com/mnabdelghani/udmd-public}. This document supplements the main note; its filtering and numerical examples do not add assumptions to the note's theorems.
+
+\input{supplement-filtering}
+\input{supplement-numerics}
+
+\section*{Acknowledgment of assistance}
+The funding, competing-interest and generative-AI disclosures in the main note also apply to this supplement. AI assistance included exposition, examples and numerical software. All figures are drawn by the supplied plotting code from explicit inputs or simulated values.
+
+\bibliographystyle{tfq}
+\bibliography{udmd}
+\end{document}

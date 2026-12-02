@@ -1,0 +1,52 @@
+% Generated appendix. All values are taken from numerical_results.json.
+\subsection{Additional numerical diagnostics}\label{app:numerical-diagnostics}
+The following tables report the remaining time-by-lag summaries, the
+baseline pointwise discrepancies, and the terminal reduced-state values.
+They are generated from the same run as Section~\ref{sec:supp-numerics}.
+The CSV outputs additionally retain every plotted evaluation time and
+ensemble regression coefficient. SD denotes across-path standard deviation.
+\begin{table}[H]\centering\small
+\caption{Full reporting-lag study: absolute paired reduced-state difference.}
+\begin{tabular}{rrrrr}\toprule
+$\delta$ & $t$ & Mean & SD & SE\\\midrule
+0.020 & 0.25 & 1.786708 & 2.639597 & 0.018665 \\
+0.020 & 0.50 & 1.736037 & 2.597791 & 0.018369 \\
+0.020 & 0.75 & 1.794944 & 2.831200 & 0.020020 \\
+0.020 & 1.00 & 1.775631 & 2.784499 & 0.019689 \\
+0.010 & 0.25 & 0.944836 & 2.033576 & 0.014380 \\
+0.010 & 0.50 & 0.911299 & 2.031768 & 0.014367 \\
+0.010 & 0.75 & 0.955494 & 2.190003 & 0.015486 \\
+0.010 & 1.00 & 0.937086 & 2.150418 & 0.015206 \\
+0.005 & 0.25 & 0.495629 & 1.546791 & 0.010937 \\
+0.005 & 0.50 & 0.471621 & 1.505748 & 0.010647 \\
+0.005 & 0.75 & 0.473596 & 1.532481 & 0.010836 \\
+0.005 & 1.00 & 0.488653 & 1.593733 & 0.011269 \\
+0.001 & 0.25 & 0.104277 & 0.744894 & 0.005267 \\
+0.001 & 0.50 & 0.091901 & 0.657556 & 0.004650 \\
+0.001 & 0.75 & 0.095158 & 0.685207 & 0.004845 \\
+0.001 & 1.00 & 0.101374 & 0.749727 & 0.005301 \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\small
+\caption{Pointwise absolute discrepancy for the baseline reporting lag.}
+\begin{tabular}{rrrr}\toprule
+$t$ & Mean & SD & SE\\\midrule
+0.25 & 0.104277 & 0.744894 & 0.005267 \\
+0.50 & 0.091901 & 0.657556 & 0.004650 \\
+0.75 & 0.095158 & 0.685207 & 0.004845 \\
+1.00 & 0.101374 & 0.749727 & 0.005301 \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\small
+\caption{Terminal reduced-state conditional values under the two reporting rules.}
+\begin{tabular}{lrrr}\toprule
+Value & Mean & SD & SE\\\midrule
+$v^r_1$ & 99.664671 & 45.252191 & 0.319981 \\
+$v^\delta_1$ & 99.660609 & 45.263116 & 0.320059 \\
+\bottomrule\end{tabular}\end{table}
+The maximum finite-event error in the post-update identity
+$C^+_{t_j}=D_{t_j+}=N_{t_j+}+A^C_{t_j}$, across paths and events, was
+$7.105\times10^{-15}$.
+The observed downward right variation per event was
+$0.06248658$.
+The enlarged-truncation sample check gave a maximum normalized discrepancy
+of $\UDMDTruncationError$. These are numerical diagnostics, not uniform
+error bounds or proofs of the decomposition assertions.

@@ -1,0 +1,81 @@
+{
+  "status": "complete",
+  "utc": "2026-12-02T23:51:53.001876+00:00",
+  "profile": "paper",
+  "configuration": {
+    "profile": "paper",
+    "finite_event": {
+      "seed": 20260927,
+      "paths": 100000,
+      "events": 20,
+      "q0": 0.6,
+      "q1": 0.15,
+      "a": 0.25
+    },
+    "brownian_poisson": {
+      "seed": 20260928,
+      "paths": 20000,
+      "steps": 1000,
+      "lambda": 5.0,
+      "gamma": 0.25,
+      "rho": 0.5
+    }
+  },
+  "configuration_sha256": "71153d23d0ba09a265d5877d5f7d70ec1e62cca675bfe633c2328953c0152ada",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "source_sha256": {
+    "src/reproduce.py": "411d362925b20824ff82833054ffba8e24b35e75309ca22d193c6676dc6293ce",
+    "src/udmd/__init__.py": "6d0ea596f795e4ede40e8b9cf3a5a04842c20ef36fa7b6720ad71f290ba76693",
+    "src/udmd/exact_examples.py": "4ac23152ea316cb41933317b031bc04587249d3be7f7caaf7358ca11b12e56bd",
+    "src/udmd/numerics.py": "cbfb38ad75344dc0f4041c8e096e53476db25eb275263d8016e7db8c813d18fe",
+    "src/udmd/reporting.py": "93d22430047335629bbe770f8358327e89d7cfa67a23e5f5e0f2536392904e77"
+  },
+  "output_sha256": {
+    "figures/udmd_fig_projection.pdf": "af116fead0bfdb8ab49d161eaf893081c4d7737332bf01f1e81fb9f7ea6ffe25",
+    "figures/udmd_fig_projection.png": "75e89d67012a494b1336fb3d2bc759ad94e8551f402677c81c348bb860134f82",
+    "figures/udmd_old_filter_difference.pdf": "a1ac693aa6caebc388cbbbd4d738253af521660104c62893fa91ddc6da0874c3",
+    "figures/udmd_old_filter_difference.png": "cd24345f767030fbc6074a2dccea9d22f2e6c5393b320416e9bd474feafc99ec",
+    "figures/udmd_old_filtered_paths.pdf": "ae3bcba6d0eb9cf80721712cd2e2a972a4c11f0e4379be1ce42188169ac69f01",
+    "figures/udmd_old_filtered_paths.png": "cbeaf02527659702238fcf8738c63266187b3686b6770aad37ca3390a5de823c",
+    "figures/udmd_old_hedge_ratios.pdf": "7c41d39c588696f853901a1302b792f4054b73aa6ab9b70457b067d51b113888",
+    "figures/udmd_old_hedge_ratios.png": "2030a05264c97a62ba7de7d2e8bf517ebce1420e79a94877a0ac6477dae74704",
+    "figures/udmd_section10_compatible.pdf": "6fc6d9c9462fd2b48248204bbd3d152dcc85077e0910c7dd2c43932bfd7f613e",
+    "figures/udmd_section10_compatible.png": "93fc6edebc81ae020cb5e6226baf351bed700773102245a114f781d7ead76ee4",
+    "figures/udmd_section10_descents.pdf": "7ef2218419ea0aeacb7a1e43da99d5f13b0d99787c21ba7581e7d89a297f9fa7",
+    "figures/udmd_section10_descents.png": "1d8c3fed54aac210406de21fa6714c8c4a9ff3ac28022618ae7e3b990496078b",
+    "figures/udmd_section10_downward_variation.pdf": "0039e8c08630f0e6275b848afdfa4706b741c96caac2ae51c0f6d0c26cc39cd6",
+    "figures/udmd_section10_downward_variation.png": "3352dac8167cc07ee920a3260662ceec87945c602e437e49f44bf7c75457c9bc",
+    "results/exact_examples.json": "eeec8f2c167fd504bbadb87c88e55a30094c0c23a8c90f66baf8e65945451d93",
+    "results/numerical_results.json": "cb2fb0a400efcda236be295935e01e9c5637ce77cc57fbae2cc136cbb2320e6e",
+    "results/reference_check.json": "4b9390c2ce4fd3bb403aee2433a5550becdb7b163c8a65002df5f10c4296174f",
+    "tables/brownian_discrepancy.csv": "469df7f2723238a3521fe2325163ce2361425db720a543c219af62e38dcf1fc0",
+    "tables/brownian_hedge.csv": "414bc24a77324cf3b87d9166ecaf8cb4918dca2536adca8ad37c15053181514e",
+    "tables/brownian_mesh.csv": "9b3c618fdf8d713beadda05be78bb8cfb00afed4bac7e613712e24dc132dc896",
+    "tables/brownian_path.csv": "48334e1ee21ac69ccb17d5142b316e990790e858a36ce8260f1e0c9960af1693",
+    "tables/exact_examples.csv": "83892d7b523121f7c88dbb1b54bb5d5c75d544f92943db4eb00d3654c0d0bced",
+    "tables/exact_examples.tex": "aeaea9fa0a4397a9a0a554caf9b3912f6126c76898974e9cb33af4a45af97736",
+    "tables/finite_amplitude.csv": "dab0eea10991ecf7e8c2a7042eaa9b766d6a606ef8a2f4b435af3968d6403e8c",
+    "tables/finite_path.csv": "0ffb532b655aa52d245a73f567b6638d68cfd99c203f64113746d5597d866c42",
+    "tables/finite_terminal.csv": "92518e6201cc7fe5512d32177052be38bb129dc3f425088ef85a07e1c35cd509",
+    "tables/projection_schematic_inputs.csv": "933cef97987f9dda42279dfa4d3343d266be9dc409fa15e919a4a19df6811b87",
+    "tables/udmd_additional_numerics.tex": "b1c2ac4a4630d9b4e5aa6c6c37000abedaac4248d7dc47eef1873b9f935985cc",
+    "tables/udmd_brownian_lag_rows.tex": "cd2df36f7b2dfe3be68c81fa4931696b758907d77e272caa9d551c033398d9e3",
+    "tables/udmd_brownian_terminal_rows.tex": "7dd203dbb38aed3965a1aaee72c6ae23032ca812022e90b1ae2f538bb952c22b",
+    "tables/udmd_finite_amplitude_rows.tex": "ed59bb0dcb5a3fcaa1de053c0cc5aa5bb200bdf0c265fbe165a51a21e9f5c946",
+    "tables/udmd_finite_baseline_rows.tex": "705639dfd8a4a1311c276a035717802518c01cb9c68b559e1546ec88d9b7870e",
+    "tables/udmd_numerical_macros.tex": "4f3da93542ff982f5cf490826e71628e4a40643914471e79b62ab015812d9603"
+  },
+  "reference_check": {
+    "checked_cells": 71,
+    "passed": true,
+    "differences": []
+  },
+  "elapsed_seconds": 14.078,
+  "schematic": "Fixed illustrative path; inputs in tables/projection_schematic_inputs.csv"
+}

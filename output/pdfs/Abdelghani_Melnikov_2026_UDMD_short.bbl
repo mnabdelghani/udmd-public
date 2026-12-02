@@ -1,0 +1,59 @@
+\begin{thebibliography}{10}
+\newcommand{\printfirst}[2]{#1}
+\newcommand{\switchargs}[2]{#2#1}
+\providecommand{\url}[1]{\normalfont{#1}}
+\providecommand{\urlprefix}{Available at }
+
+\bibitem{Kramkov1996}
+D.O. Kramkov, \emph{Optional decomposition of supermartingales and hedging
+  contingent claims in incomplete security markets}, Probability Theory and
+  Related Fields 105 (1996), pp. 459--479.
+
+\bibitem{FoellmerKabanov1998}
+H. F{\"o}llmer and Y.M. Kabanov, \emph{Optional decomposition and {Lagrange}
+  multipliers}, Finance and Stochastics 2 (1998), pp. 69--81.
+
+\bibitem{StrickerYan1998}
+C. Stricker and J.A. Yan, \emph{Some remarks on the optional decomposition
+  theorem}, in \emph{S{\'e}minaire de Probabilit{\'e}s {XXXII}}, Lecture Notes
+  in Mathematics Vol. 1686, Springer,  1998, pp. 56--66.
+
+\bibitem{Jacka2012}
+S. Jacka, \emph{A simple proof of {Kramkov}'s result on uniform supermartingale
+  decompositions}, Stochastics 84 (2012), pp. 599--602.
+
+\bibitem{AbdelghaniMelnikov2019}
+M. Abdelghani and A. Melnikov, \emph{Optional decomposition of optional
+  supermartingales and applications to filtering and finance}, Stochastics 91
+  (2019), pp. 797--816.
+
+\bibitem{DellacherieMeyer75}
+C. Dellacherie and P.A. Meyer, \emph{Un nouveau th{\'e}or{\`e}me de projection
+  et de section}, in \emph{S{\'e}minaire de Probabilit{\'e}s {IX}}, Lecture
+  Notes in Mathematics Vol. 465, Springer,  1975, pp. 239--245,
+  \urlprefix\url{https://www.numdam.org/item/SPS_1975__9__239_0/}.
+
+\bibitem{DellacherieMeyer1982}
+C. Dellacherie and P.A. Meyer, \emph{{Probabilities and Potential B: Theory of
+  Martingales}}, North-Holland Mathematics Studies Vol.~72, North-Holland,
+  1982.
+
+\bibitem{Galchuk1978}
+L.I. Gal'chuk, \emph{On the existence of optional modifications for
+  martingales}, Theory of Probability and Its Applications 22 (1978), pp.
+  572--573.
+
+\bibitem{Galchuk1981}
+L.I. Gal'chuk, \emph{Optional martingales}, Mathematics of the USSR-Sbornik 40
+  (1981), pp. 435--468.
+
+\bibitem{Galchuk1982}
+L.I. Gal'chuk, \emph{Decomposition of optional supermartingales}, Mathematics
+  of the USSR-Sbornik 43 (1982), pp. 145--158.
+
+\bibitem{Galchuk1985}
+L.I. Gal'chuk, \emph{Stochastic integrals with respect to optional
+  semimartingales and random measures}, Theory of Probability and Its
+  Applications 29 (1985), pp. 93--108.
+
+\end{thebibliography}

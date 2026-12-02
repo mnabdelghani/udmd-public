@@ -1,0 +1,1036 @@
+{
+  "arithmetic": "exact rational",
+  "cases": [
+    {
+      "case": "negative_right",
+      "law": "Q",
+      "states": [
+        0,
+        2
+      ],
+      "probabilities": [
+        "1/2",
+        "1/2"
+      ],
+      "cost": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "value": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "lifted_cost": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "projected_cost": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "correction": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "jumps": [
+        {
+          "left": "1",
+          "right": "-1",
+          "lifted": "0"
+        },
+        {
+          "left": "1",
+          "right": "1",
+          "lifted": "2"
+        }
+      ],
+      "checks": {
+        "cost": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": false,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        "value": {
+          "adapted": true,
+          "submartingale": false,
+          "supermartingale": true,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "-1",
+              "-1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        },
+        "gain": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": true,
+          "martingale": true,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      },
+      "balance_exact": true,
+      "projection_exact": true
+    },
+    {
+      "case": "negative_left",
+      "law": "Q",
+      "states": [
+        -1,
+        1
+      ],
+      "probabilities": [
+        "1/2",
+        "1/2"
+      ],
+      "cost": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          -1,
+          1
+        ]
+      ],
+      "value": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "lifted_cost": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "projected_cost": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "correction": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "jumps": [
+        {
+          "left": "1",
+          "right": "0",
+          "lifted": "1"
+        },
+        {
+          "left": "-1",
+          "right": "2",
+          "lifted": "1"
+        }
+      ],
+      "checks": {
+        "cost": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": false,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ]
+        },
+        "value": {
+          "adapted": true,
+          "submartingale": false,
+          "supermartingale": true,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-2"
+            ]
+          ]
+        },
+        "gain": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": true,
+          "martingale": true,
+          "increasing": true,
+          "conditional_increments": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ]
+        }
+      },
+      "balance_exact": true,
+      "projection_exact": true
+    },
+    {
+      "case": "common_consumption",
+      "law": "Q(q=1/8)",
+      "states": [
+        -1,
+        0,
+        1
+      ],
+      "probabilities": [
+        "1/8",
+        "3/4",
+        "1/8"
+      ],
+      "cost": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "value": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "lifted_cost": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "projected_cost": [
+        [
+          0,
+          "5/4",
+          2
+        ],
+        [
+          0,
+          "5/4",
+          1
+        ],
+        [
+          0,
+          "5/4",
+          2
+        ]
+      ],
+      "correction": [
+        [
+          0,
+          "5/4",
+          0
+        ],
+        [
+          0,
+          "5/4",
+          0
+        ],
+        [
+          0,
+          "5/4",
+          0
+        ]
+      ],
+      "jumps": [
+        {
+          "left": "0",
+          "right": "2",
+          "lifted": "2"
+        },
+        {
+          "left": "0",
+          "right": "1",
+          "lifted": "1"
+        },
+        {
+          "left": "0",
+          "right": "2",
+          "lifted": "2"
+        }
+      ],
+      "checks": {
+        "cost": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": false,
+          "martingale": false,
+          "increasing": true,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "5/4",
+              "5/4",
+              "5/4"
+            ]
+          ]
+        },
+        "value": {
+          "adapted": true,
+          "submartingale": false,
+          "supermartingale": true,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-5/4",
+              "-5/4",
+              "-5/4"
+            ]
+          ]
+        },
+        "gain": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": true,
+          "martingale": true,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        }
+      },
+      "balance_exact": true,
+      "projection_exact": true
+    },
+    {
+      "case": "common_consumption",
+      "law": "Q(q=1/4)",
+      "states": [
+        -1,
+        0,
+        1
+      ],
+      "probabilities": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "cost": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "value": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "lifted_cost": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "projected_cost": [
+        [
+          0,
+          "3/2",
+          2
+        ],
+        [
+          0,
+          "3/2",
+          1
+        ],
+        [
+          0,
+          "3/2",
+          2
+        ]
+      ],
+      "correction": [
+        [
+          0,
+          "3/2",
+          0
+        ],
+        [
+          0,
+          "3/2",
+          0
+        ],
+        [
+          0,
+          "3/2",
+          0
+        ]
+      ],
+      "jumps": [
+        {
+          "left": "0",
+          "right": "2",
+          "lifted": "2"
+        },
+        {
+          "left": "0",
+          "right": "1",
+          "lifted": "1"
+        },
+        {
+          "left": "0",
+          "right": "2",
+          "lifted": "2"
+        }
+      ],
+      "checks": {
+        "cost": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": false,
+          "martingale": false,
+          "increasing": true,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "3/2",
+              "3/2",
+              "3/2"
+            ]
+          ]
+        },
+        "value": {
+          "adapted": true,
+          "submartingale": false,
+          "supermartingale": true,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-3/2",
+              "-3/2",
+              "-3/2"
+            ]
+          ]
+        },
+        "gain": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": true,
+          "martingale": true,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        }
+      },
+      "balance_exact": true,
+      "projection_exact": true
+    },
+    {
+      "case": "common_consumption",
+      "law": "Q(q=3/8)",
+      "states": [
+        -1,
+        0,
+        1
+      ],
+      "probabilities": [
+        "3/8",
+        "1/4",
+        "3/8"
+      ],
+      "cost": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "value": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "lifted_cost": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "projected_cost": [
+        [
+          0,
+          "7/4",
+          2
+        ],
+        [
+          0,
+          "7/4",
+          1
+        ],
+        [
+          0,
+          "7/4",
+          2
+        ]
+      ],
+      "correction": [
+        [
+          0,
+          "7/4",
+          0
+        ],
+        [
+          0,
+          "7/4",
+          0
+        ],
+        [
+          0,
+          "7/4",
+          0
+        ]
+      ],
+      "jumps": [
+        {
+          "left": "0",
+          "right": "2",
+          "lifted": "2"
+        },
+        {
+          "left": "0",
+          "right": "1",
+          "lifted": "1"
+        },
+        {
+          "left": "0",
+          "right": "2",
+          "lifted": "2"
+        }
+      ],
+      "checks": {
+        "cost": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": false,
+          "martingale": false,
+          "increasing": true,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "7/4",
+              "7/4",
+              "7/4"
+            ]
+          ]
+        },
+        "value": {
+          "adapted": true,
+          "submartingale": false,
+          "supermartingale": true,
+          "martingale": false,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-7/4",
+              "-7/4",
+              "-7/4"
+            ]
+          ]
+        },
+        "gain": {
+          "adapted": true,
+          "submartingale": true,
+          "supermartingale": true,
+          "martingale": true,
+          "increasing": false,
+          "conditional_increments": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        }
+      },
+      "balance_exact": true,
+      "projection_exact": true
+    }
+  ],
+  "reference_law_gain": {
+    "adapted": true,
+    "submartingale": true,
+    "supermartingale": false,
+    "martingale": false,
+    "increasing": false,
+    "conditional_increments": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    ]
+  },
+  "delayed_filtering": {
+    "states": [
+      0,
+      2
+    ],
+    "probabilities": [
+      "1/2",
+      "1/2"
+    ],
+    "projected_cost": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "compensator": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "martingale": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "filtered_value": [
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "checks": {
+      "projected_cost": {
+        "adapted": true,
+        "submartingale": true,
+        "supermartingale": false,
+        "martingale": false,
+        "increasing": false,
+        "conditional_increments": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "compensator": {
+        "adapted": true,
+        "submartingale": true,
+        "supermartingale": false,
+        "martingale": false,
+        "increasing": true,
+        "conditional_increments": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "martingale": {
+        "adapted": true,
+        "submartingale": true,
+        "supermartingale": true,
+        "martingale": true,
+        "increasing": false,
+        "conditional_increments": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "filtered_value": {
+        "adapted": true,
+        "submartingale": false,
+        "supermartingale": true,
+        "martingale": false,
+        "increasing": false,
+        "conditional_increments": [
+          [
+            "-1",
+            "-1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      }
+    }
+  }
+}

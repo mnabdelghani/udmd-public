@@ -1,0 +1,14 @@
+case,law,state,probability,C_before,C_at,C_after,left_jump,right_jump,lifted_jump,projected_at,K_at
+negative_right,Q,0,1/2,0,1,0,1,-1,0,1,0
+negative_right,Q,2,1/2,0,1,2,1,1,2,1,0
+negative_left,Q,-1,1/2,0,1,1,1,0,1,1,0
+negative_left,Q,1,1/2,0,-1,1,-1,2,1,1,2
+common_consumption,Q(q=1/8),-1,1/8,0,0,2,0,2,2,5/4,5/4
+common_consumption,Q(q=1/8),0,3/4,0,0,1,0,1,1,5/4,5/4
+common_consumption,Q(q=1/8),1,1/8,0,0,2,0,2,2,5/4,5/4
+common_consumption,Q(q=1/4),-1,1/4,0,0,2,0,2,2,3/2,3/2
+common_consumption,Q(q=1/4),0,1/2,0,0,1,0,1,1,3/2,3/2
+common_consumption,Q(q=1/4),1,1/4,0,0,2,0,2,2,3/2,3/2
+common_consumption,Q(q=3/8),-1,3/8,0,0,2,0,2,2,7/4,7/4
+common_consumption,Q(q=3/8),0,1/4,0,0,1,0,1,1,7/4,7/4
+common_consumption,Q(q=3/8),1,3/8,0,0,2,0,2,2,7/4,7/4
