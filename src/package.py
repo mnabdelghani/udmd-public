@@ -28,28 +28,30 @@ def package() -> None:
     check(artifacts=True)
     destination = ROOT / "output/submission"
     destination.mkdir(parents=True, exist_ok=True)
-    source = files_under(ROOT / "tex") | {ROOT / "src/build.py"}
-    for name in ("paper", "supplement"):
-        manifest = json.loads((ROOT / f"output/results/{name}_build.json").read_text())
-        source.update(ROOT / p for p in manifest["source_sha256"])
-        pdf = ROOT / manifest["pdf"]
-        source.update({pdf, pdf.with_suffix(".bbl")})
+    manifest = json.loads((ROOT / "output/results/paper_build.json").read_text())
+    source = {ROOT / p for p in manifest["source_sha256"]}
+    source.update({ROOT / "src/build.py", ROOT / "tex/vendor/interact/README.md"})
+    pdf = ROOT / manifest["pdf"]
+    source.update({pdf, pdf.with_suffix(".bbl")})
     instructions = """# Portable LaTeX source package
 
 Extract all files together, preserving directories. From this directory run:
 
-    python3 src/build.py all
+    python3 src/build.py paper
 
 Python uses only its standard library. Install pdfLaTeX, BibTeX, Latin Modern,
 and the usual LaTeX math/graphics packages. The publisher's Interact class and
 Q bibliography style are in tex/vendor/interact. No external data, network
 access, shell escape or files from the authors' working repository are needed.
-Generated figures and table inputs are included. Rebuilt PDFs and bibliographies
-are written to output/pdfs; intermediate files remain in output/build.
+The rebuilt PDF and bibliography are written to output/pdfs; intermediate files
+remain in output/build.
 
-Use the main paper and supplement as separate PDF uploads. Check the journal's
-current upload instructions before submitting sources. This package is for
-author review and is not a record of journal submission.
+This journal source package contains only the main manuscript and its required
+files. The additional filtering and numerical supplement remains publicly
+available at https://github.com/mnabdelghani/udmd-public and is not part of the
+planned journal submission. Check the journal's current upload instructions
+before submitting sources. This package is for author review and is not a
+record of journal submission.
 """
     write_zip(destination / "stochastics-tex-source.zip", source, {"BUILD.md": instructions})
     complete = {ROOT / p for p in ("README.md", "Makefile", "requirements.txt", ".gitignore", ".gitattributes")}

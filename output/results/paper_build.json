@@ -1,9 +1,9 @@
 {
   "target": "paper",
   "pdf": "output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf",
-  "pdf_sha256": "1a5704fbc525f91004f163fa103c7eea7de17334140a1a9dcbf16db236a6915d",
+  "pdf_sha256": "0aa67de9ff532c73eb1d33b9b756d295e11b5f91bb8b3816439b42ad9c373b4e",
   "source_sha256": {
-    "tex/Abdelghani_Melnikov_2026_UDMD_short.tex": "516d15a4857f9d3df80590147b38e15a9d422008edc17152ffdd50fa3b66a545",
+    "tex/Abdelghani_Melnikov_2026_UDMD_short.tex": "a5969a541826da27d7f9cf4f542a49107d500b262c42d26518e4a3ea3543e660",
     "tex/authors.tex": "fb15020d68387ddb6fabdc362aa06f17c6e08f4206e9edc2fbbea4dee8e49be8",
     "tex/udmd-style.tex": "73ef20a4eb1482b4f426911ad9f4562e993e5ee9ecc77ce1e16b84d060cd5bbd",
     "tex/udmd.bib": "274ffb13fd77e413fdacae8dd9efee389ed0369afb58bda11039f631f2698cf8",

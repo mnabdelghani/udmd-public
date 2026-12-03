@@ -28,7 +28,7 @@ with one predictable integrand $\varphi$ and one adapted increasing process $C$ 
 
 On a filtration without right continuity, a natural construction first obtains a decomposition of the right-limit processes and then projects onto the original filtration. This is the route considered in Abdelghani and Melnikov \citep[Theorem~3.1]{AbdelghaniMelnikov2019}. The present note specifies conditions under which that construction gives increasing consumption. These are additional conditions for the projection step; they are not inferred here from the hypotheses stated in that theorem. An increasing lifted cost alone does not ensure that the cost recovered on the original filtration is increasing.
 
-The question is what remains of increasing consumption after returning to the original information. We first identify the exact projected cost and its increasingness criterion, then justify projection of the stochastic integral by common approximation. We compare projection with \emph{pathwise descent}, which returns to the original processes and recovers the cost directly from the original value and trading gain. We then state the common-pair conclusion under equivalent probabilities. Examples separate the roles of projection, the original value, integrability and the pricing family. The \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/supplement.pdf}{accompanying supplement} develops the filtering interpretation and gives reproducible numerical illustrations.
+The question is what remains of increasing consumption after returning to the original information. We first identify the exact projected cost and its increasingness criterion, then justify projection of the stochastic integral by common approximation. We compare projection with \emph{pathwise descent}, which returns to the original processes and recovers the cost directly from the original value and trading gain. We then state the common-pair conclusion under equivalent probabilities. Examples separate the roles of projection, the original value, integrability and the pricing family.
 
 \section{Preliminaries and Framework}
 \label{sec:framework}
@@ -443,12 +443,13 @@ For $X$ to be an original-filtration martingale, an equivalent law must satisfy 
 
 Projection of a closed lifted balance gives the exact original cost $C={}^oC^+-(Y-{}^oY^+)$, a strong submartingale under the stated hypotheses. It is increasing precisely when $C^+_{t-}\le C_t\le C^+_t$ simultaneously. Common elementary approximation identifies the projected trading gain without requiring one-sided limits of $\varphi$. For a common lifted pair, the resulting representation uses the same integrand and cost under the reference probability and the specified equivalent pricing probabilities.
 
+Additional examples, filtering applications and simulation experiments are available in the \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/supplement.pdf}{publicly accessible supplement}.
 
 \section*{Acknowledgments}
-Supported by the Natural Sciences and Engineering Research Council of Canada (NSERC), Grant RGPIN-2025-04808. The views expressed are the authors' and do not represent Wells Fargo or its affiliates. The authors declare no competing interests. Generative AI tools (GPT 6 Astra and Fable 5.2, together with Codex for the public package) assisted with drafting, mathematical exploration, illustrative examples, reference checks, software and \LaTeX{} preparation. The authors take responsibility for the final text, its claims and references.
+Supported by the Natural Sciences and Engineering Research Council of Canada (NSERC), Grant RGPIN-2025-04808. The views expressed are the authors' and do not represent Wells Fargo or its affiliates. The authors declare no competing interests. AI tools assisted with proofreading the paper, mathematical exploration, reference checks, simulation software development, and final \LaTeX{} preparation.
 
-\section*{Supplementary material and data availability}
-The supplementary document, \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/supplement.pdf}{\texttt{supplement.pdf}}, contains the filtering discussion and numerical experiments. Source code, configurations, exact reference values, generated figures and tables, and both \LaTeX{} documents are available at \url{https://github.com/mnabdelghani/udmd-public}. All numerical inputs are synthetic; no external or proprietary data are required. The repository records the random seeds and reproduction commands.
+\section*{Data and code availability}
+Source code, configurations, exact reference values and generated results for the experiments in the public supplement are available at \url{https://github.com/mnabdelghani/udmd-public}. All numerical inputs are synthetic; no external or proprietary data are required. The repository records the random seeds and reproduction commands.
 
 \bibliographystyle{tfq}
 \bibliography{udmd}

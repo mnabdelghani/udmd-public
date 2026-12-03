@@ -4,8 +4,10 @@
 
 Author preprint prepared for *Stochastics: An International Journal of
 Probability and Stochastic Processes*. This repository contains the short
-paper, its filtering and numerical supplement, and reproducible code. It is
-not a journal acceptance or a record of submission.
+paper, its filtering and numerical supplement, and reproducible code. Only
+the main paper is intended for journal submission; the supplement remains
+public additional reading. This is not a journal acceptance or a record of
+submission.
 
 - [Read the main paper](output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf)
 - [Read the supplement](output/pdfs/supplement.pdf)

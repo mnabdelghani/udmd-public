@@ -17,11 +17,12 @@ before submission; the chosen layout is not a claim of complete venue compliance
 ## Prepared files
 
 - `output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf`: main manuscript.
-- `output/pdfs/supplement.pdf`: filtering and numerical supplement, to accompany
-  the paper **for peer review**.
+- `output/pdfs/supplement.pdf`: public additional examples, filtering applications
+  and numerical experiments, linked from the paper but not included in the
+  planned journal submission.
 - `tex/`: editable sources, bibliography and necessary publisher files.
-- `output/submission/stochastics-tex-source.zip`: portable LaTeX/PDF package,
-  created by `make package`.
+- `output/submission/stochastics-tex-source.zip`: portable main-paper-only
+  LaTeX/PDF package, created by `make package`.
 - `output/submission/udmd-reproducibility.zip`: code, synthetic inputs, outputs
   and documents, created by the same command. These local ZIPs are not committed.
 
@@ -40,7 +41,7 @@ an ORCID or email for the other author.
 2. Resolve the AI-policy issue before submitting. The publisher's current
    [AI manuscript guidance](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/)
    prohibits AI first drafting of manuscript sections and permits specified
-   editorial and software assistance. This project's disclosure includes drafting
+   editorial and software assistance. This project's development history includes drafting
    and substantive assistance with examples and software. Do not change that to
    a copyediting-only declaration. Clarify eligibility with the journal based
    on the actual workflow; disclosure alone does not establish compliance.
@@ -48,13 +49,12 @@ an ORCID or email for the other author.
    policy. Unperformed author checks must not be declared as completed.
 3. Prepare the authors' cover letter to Professor Jacka, identifying the relation
    to the 2019 Stochastics paper, the precise additional projection conditions,
-   and the accompanying supplement. Confirm exclusive submission and coauthor
+   and the public repository of additional material. Confirm exclusive submission and coauthor
    approval only when true. Use the journal homepage's current submission link.
-4. Upload the supplement for review with the paper. The publisher's
-   [supplementary-material guidance](https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/enhancing-your-article-with-supplementary-material/)
-   says supplements must be complete and are not copyedited or sent as proofs.
-   Confirm with the editor that the filtering discussion fits the supplement's
-   scope. Keep editor correspondence out of public supplementary-file categories.
+4. Submit only the main manuscript and its required source files. The filtering
+   and numerical supplement remains publicly accessible through the conclusion's
+   link; it is not being offered as journal supplementary material. The full
+   reproducibility ZIP retains both documents for public use.
 
 The public repository supplies the generated data, configurations and code named
 in the [data-availability statement](https://authorservices.taylorandfrancis.com/data-sharing/share-your-data/data-availability-statements/).
