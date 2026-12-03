@@ -85,6 +85,17 @@ Canonical provenance and SHA-256 input/output hashes are in
 [`output/results`](output/results). PDF timestamps and platform-dependent
 floating-point details need not be byte-identical on another machine.
 
+## Visual source previews
+
+For visual editors that cannot read definitions through `\input`, open the
+generated [main preview](output/viewer/main_preview.tex) or
+[supplement preview](output/viewer/supplement_preview.tex). They contain the
+shared definitions and compiled bibliography in one file. **Edit the canonical
+files in `tex/`, not these generated copies.** After rebuilding both PDFs, run
+`python3 src/preview.py --validate` to refresh the previews and check that ordinary
+pdfLaTeX compilation preserves each canonical PDF page's text (ignoring spacing).
+`python3 src/preview.py --check` verifies their recorded input and output hashes.
+
 ## Citation and permissions
 
 Please cite the authors, manuscript title, repository URL and the commit used.

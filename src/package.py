@@ -53,7 +53,7 @@ author review and is not a record of journal submission.
 """
     write_zip(destination / "stochastics-tex-source.zip", source, {"BUILD.md": instructions})
     complete = {ROOT / p for p in ("README.md", "Makefile", "requirements.txt", ".gitignore", ".gitattributes")}
-    for folder in ("src", "data", "tex", "output/pdfs", "output/figures", "output/tables", "output/results"):
+    for folder in ("src", "data", "tex", "output/pdfs", "output/figures", "output/tables", "output/results", "output/viewer"):
         complete.update(files_under(ROOT / folder))
     write_zip(destination / "udmd-reproducibility.zip", complete)
 

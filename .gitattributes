@@ -4,4 +4,5 @@
 # Preserve generated CSV bytes and the publisher's unmodified source files.
 output/tables/*.csv -text whitespace=cr-at-eol
 tex/vendor/interact/* -text -whitespace
+output/viewer/interact.cls -text -whitespace
 output/pdfs/*.bbl -whitespace
