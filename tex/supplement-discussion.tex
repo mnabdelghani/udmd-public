@@ -1,0 +1,403 @@
+\section{Additional explanations for the main note}
+\label{sec:supp-discussion}
+
+The main note contains four formal statements: the \emph{Projected consumption}
+theorem, the \emph{Common approximation and integral projection}
+proposition, the \emph{Uniform transfer of terminal $L^1$ convergence}
+lemma, and the \emph{A common representation} corollary. We refer
+to them by title so that this supplement can be read independently of
+their numbering. Their proofs are in the main note. The discussions
+below state their regularity and integrability hypotheses explicitly.
+In particular, a projected gain is distinguished from an admitted
+component integral; their identification requires the conditions
+specified in Section~\ref{sec:supp-approximation}.
+
+\subsection{Notation and the two cost jumps}
+
+We use the main note's notation. The original filtration is
+$\F=(\mathcal F_t)$, its right-continuous enlargement is
+$\Fp=(\mathcal F_{t+})$, and $\G$ is the usual augmentation of $\Fp$.
+Processes and filtrations are extended constantly after the finite
+horizon $T$. For a regulated process $W$, write $W^+_t=W_{t+}$,
+$\Delta W_t=W_t-W_{t-}$ and $\Delta^+W_t=W_{t+}-W_t$.
+The first jump is the left jump; the second is the right jump.
+The symbol ${}^o$ denotes optional projection onto $\F$ under the
+probability $Q$ currently specified. We use the optional-process theory
+of Dellacherie--Meyer and Galchuk
+\citep{DellacherieMeyer75,DellacherieMeyer1982,Galchuk1978,Galchuk1981,Galchuk1982,Galchuk1985}.
+
+For $X=X_0+X^r+X^g$, with a c\`adl\`ag component $X^r$ and a
+left-continuous component $X^g$ with right limits, the admitted pair
+integral is
+\begin{equation}\label{eq:supp-pair-integral}
+(f,g)\circ X_t
+=\int_{(0,t]}f_s\,dX^r_s+\int_{[0,t)}g_s\,dX^g_{s+}.
+\end{equation}
+Its jump identities are
+$\Delta((f,g)\circ X)=f\Delta X$ and
+$\Delta^+((f,g)\circ X)=g\Delta^+X$.
+Membership in both component domains is required; the second integral
+is Galchuk's optional integral, not an ordinary It\^o integral with an
+arbitrary optional integrand.
+
+Throughout the supplementary cost discussion, assume that $Y$ is a
+\emph{regulated optional strong} $Q$-supermartingale of class $(D;\F)$,
+with $Y_{0+}=Y_0=y_0$, and that $C^+$ is a \emph{c\`adl\`ag},
+$\G$-adapted increasing process with $C^+_0=0$ and
+$\E_Q C^+_T<\infty$. Assume also that $Y^++C^+$ is a closed
+$\G$-martingale. These are standing hypotheses here: optionality alone
+does not supply the stipulated path regularity or the strong
+stopping-time inequalities. A lifted trading balance, when available,
+has the form $Y^++C^+=y_0+\varphi\cdot X^+$.
+Under these hypotheses, the original cost in the main note's
+\emph{Projected consumption} statement is
+\begin{equation}\label{eq:supp-residual-definitions}
+K=Y-{}^oY^+\ge0,\qquad C={}^oC^+-K.
+\end{equation}
+Then $C$ is a regulated strong submartingale,
+$C_{t+}=C^+_t$ and $C_{t-}=C^+_{t-}$. Its increasingness criterion is
+the simultaneous sandwich
+\begin{equation}\label{eq:supp-sandwich}
+C^+_{t-}\le C_t\le C^+_t\qquad(0<t\le T),
+\end{equation}
+outside one null set. At an original stopping time $\tau$, the value
+correction satisfies
+\[
+K_\tau=-\E_Q[\Delta^+Y_\tau\mid\mathcal F_\tau]\ge0.
+\]
+It records the conditional mean decrease in value across the right
+jump. Using ${}^oC^+$ alone would represent ${}^oY^+$ instead of the
+original $Y$. This distinction can occur on a right-continuous
+filtration: right continuity of $Y$, rather than of the filtration
+alone, would make $K$ zero. Example~\ref{ex:value-gap} isolates this
+effect.
+
+Since $C^+_-=C_-$ is original-predictable, its projection is itself.
+Thus projecting $C^+=C^+_-+\Delta C^+$ and using
+\eqref{eq:supp-residual-definitions} gives
+\begin{equation}\label{eq:supp-jump-split}
+\Delta C={}^o(\Delta C^+)-K,\qquad
+\Delta^+C=\Delta C^+-{}^o(\Delta C^+)+K.
+\end{equation}
+The sandwich is therefore equivalent to
+\begin{equation}\label{eq:supp-jump-criterion}
+0\le{}^o(\Delta C^+)_t-K_t\le\Delta C^+_t
+\qquad(0<t\le T)
+\end{equation}
+simultaneously. The net change
+$\Delta C_t+\Delta^+C_t=\Delta C^+_t\ge0$ does not ensure that both
+cost jumps are nonnegative: the values $(C_{t-},C_t,C_{t+})=(0,1,0)$
+have net change zero but a negative right jump. The inequalities in
+\eqref{eq:supp-jump-criterion} exclude a negative left jump and a
+negative right jump separately. They suffice here because $C^+$ is
+already increasing. For an arbitrary regulated process, nonnegative
+jumps alone would not exclude a continuous decrease.
+
+\subsection{Predictable representatives and common approximation}
+\label{sec:supp-approximation}
+
+On positive times $\mathcal P(\F)=\mathcal P(\Fp)$. Indeed, for
+$A\in\mathcal F_{s+}$ and $s_n\downarrow s$ with $s_n>s$,
+$A\times(s,t]=\bigcup_{n:s_n<t}A\times(s_n,t]$ is
+$\F$-predictable. Predictable representatives after augmentation are
+supplied by Galchuk \citep[Theorem~1.5]{Galchuk1981}; initial values
+are treated separately. An original-predictable representative of
+$\varphi$ is therefore measurable in both slots of
+$(\varphi,\varphi)\circ X$, since predictable processes are optional.
+Neither left nor right limits of $\varphi$ are needed for this
+measurability statement. It does not establish component integrability
+or compatibility with the lifted integral.
+
+The main note's \emph{Common approximation and integral projection}
+proposition uses bounded finite elementary, left-continuous
+$\F$-predictable integrands $\varphi^n$, with admitted original gains
+$J^n=(\varphi^n,\varphi^n)\circ X$. For the closed lifted gain
+$L=\varphi\cdot X^+$ and an optional process $J$, it assumes
+\begin{equation}\label{eq:supp-approximation}
+(\varphi^n\cdot X^+)_T\longrightarrow L_T\quad\text{in }L^1(Q),
+\qquad J^n\longrightarrow J\quad\text{ucp on }[0,T].
+\end{equation}
+Here ucp means
+$Q(\sup_{t\le T}|J^n_t-J_t|>\varepsilon)\to0$ for each
+$\varepsilon>0$. Under the proposition's closed-martingale and
+elementary-gain hypotheses, these assumptions identify the process
+$J={}^oL$ and give $J^+=L$.
+
+In this formulation $J$ is introduced as a limit of elementary gains.
+This process identification does not by itself establish membership of
+$\varphi$ in both component domains of
+\eqref{eq:supp-pair-integral}. To identify $J$ with Galchuk's pair
+integral, additionally verify that those component integrals are
+admitted and that the same elementary gains converge ucp to their
+sum. Uniqueness of the ucp limit then gives
+$J=(\varphi,\varphi)\circ X$. Below we use this notation and the
+component integral's jump identities only under this stronger
+identification. Defining a process as a gain limit does not dispense
+with that verification.
+
+These are convergences of \emph{gains}. They do not assert ucp
+convergence of $\varphi^n$ to $\varphi$, or existence of one-sided
+limits of $\varphi$. Convergence in probability alone does not justify
+taking conditional expectation through a limit. The terminal $L^1$
+condition supplies that additional control and, by the martingale
+maximal inequality, also gives
+$\varphi^n\cdot X^+\to L$ ucp. Example~\ref{ex:irregular-integrand}
+illustrates these convergences with an integrand having neither
+one-sided limit at a fixed time.
+
+When $X^+$ is square-integrable, sufficient terminal control is
+\begin{equation}\label{eq:supp-bracket-control}
+\E_Q\int_{(0,T]}(\varphi^n_s-\varphi_s)\,d\langle X^+\rangle_s
+                       (\varphi^n_s-\varphi_s)^{\mathsf T}
+\longrightarrow0.
+\end{equation}
+The It\^o isometry gives terminal $L^2$, hence $L^1$, convergence.
+For identification with the component integral, original component
+convergence must also be verified using the
+corresponding optional-integral estimates
+\citep{Galchuk1981,Galchuk1985}. Example~\ref{ex:component-domain}
+shows why lifted integrability alone is not a general component-domain
+criterion; that finite-variation example lies outside the
+closed-martingale setting of the proposition.
+
+A sufficient setting uses a common finite measure $\mu$ on the
+predictable $\sigma$-field. Assume that the original component
+integrals and the lifted integral are continuous extensions from
+finite elementary predictable processes, with square-integrable
+maximal bounds $c\|k\|_{L^2(\mu)}^2$ for elementary $k$. For
+$\varphi\in L^2(\mu)$, truncation and density give bounded finite
+elementary predictable $\varphi^n\to\varphi$ in that norm. The three
+maximal estimates give ucp and terminal $L^2$ convergence to the
+admitted integrals, establishing \eqref{eq:supp-approximation} under
+these additional control assumptions. These controls therefore supply
+both the projected-gain limit and its identification with the admitted
+component integral.
+
+\subsection{Pathwise descent and its relation to projection}
+\label{sec:supp-pathwise}
+
+The purpose of descent is to turn a representation of the right-limit
+processes into a representation of the original value through the
+original price. Lifting passes to $\Fp$; its usual augmentation $\G$
+makes classical uniform decomposition theory available when its
+hypotheses hold. However, the passage from $Y$ to $Y^+$ retains
+$Y_{t+}$ and can lose $Y_t$. Likewise, a lifted gain records the gain
+after the right jump. A lifted decomposition therefore does not by
+itself specify the original balance at that time.
+
+We use \emph{pathwise descent} for the following reconstruction:
+recover the original gain with its correct endpoints, then subtract
+the original value from initial capital plus that gain to obtain the
+cost. Once the integrals and their endpoint identity have been
+established, these operations use the values of the processes on each
+path, outside a common null set. This terminology does not assert a
+new pathwise construction of the stochastic integral itself.
+
+Retain the standing cost hypotheses above and the hypotheses of the
+main note's \emph{Common approximation and integral projection}
+proposition, with $Y^+=y_0+L-C^+$ and $L=\varphi\cdot X^+$.
+In addition, assume the component-domain and convergence conditions
+of Section~\ref{sec:supp-approximation} that identify $J$ with the
+admitted pair integral $(\varphi,\varphi)\circ X$. Thus $J^+=L$ and
+the integral's jump identity gives $\Delta^+J=\varphi\Delta^+X$.
+Subtracting its right
+jump gives
+\begin{equation}\label{eq:supp-pathwise-gain}
+J_t=L_t-\varphi_t\Delta^+X_t.
+\end{equation}
+The subtraction removes the current right jump included in the
+lifted gain. This is the endpoint difference between the original
+integral over $[0,t)$ in its right-jump component and its lifted
+counterpart. Writing the right-hand side formally would not establish
+original-filtration adaptedness or component integrability.
+
+Substituting the lifted balance into $C_t=y_0+J_t-Y_t$ gives
+\begin{equation}\label{eq:supp-pathwise-cost}
+C_t=C^+_t+\Delta^+Y_t-\varphi_t\Delta^+X_t.
+\end{equation}
+The lifted cost is adjusted for the right jumps of both value and gain.
+When both original processes are right-continuous, these corrections
+vanish. In general, $C_t$ depends on the original intermediate values,
+not only on their lifts. The expression $C=y_0+J-Y$ supplies its
+original optional version, and taking right limits gives
+$C_{t+}=y_0+L_t-Y^+_t=C^+_t$ without requiring right limits of
+$\varphi$. Example~\ref{ex:value-gap} changes only $Y_1$, preserving
+the same lift, and changes whether the reconstructed cost increases.
+
+Since $J={}^oL$, the same hypotheses also give
+\[
+C=y_0+{}^oL-Y={}^oC^+-(Y-{}^oY^+)={}^oC^+-K.
+\]
+The pathwise and projection descriptions recover the same cost for
+the same lifted pair. Projection establishes its strong-submartingale
+property. The pathwise description identifies the original values
+being restored and uses no further conditional expectation once the
+gain identity is known.
+
+Recovering an exact balance still leaves increasingness to be checked.
+The jumps of $C=y_0+J-Y$ are
+\begin{equation}\label{eq:supp-cost-jumps}
+\Delta C=\varphi\Delta X-\Delta Y,\qquad
+\Delta^+C=\varphi\Delta^+X-\Delta^+Y.
+\end{equation}
+Each must be nonnegative; this is equivalent to
+\eqref{eq:supp-sandwich}. The total-jump identity also follows
+directly from the lifted balance: for $0<t\le T$,
+$\Delta(Y^+)_t=\Delta Y_t+\Delta^+Y_t$, and likewise for $X$.
+Taking jumps therefore gives
+$\Delta C_t+\Delta^+C_t=\Delta C^+_t\ge0$ without further
+projection. Its nonnegative sum does not imply that each original
+cost jump is nonnegative. The strong-submartingale property has the
+separate justification $C=y_0+J-Y$, where $J$ is a closed optional
+martingale and $Y$ a strong supermartingale.
+
+Here the gain-projection proposition, together with the additional
+component-integral identification, justifies the construction. An
+extension beyond its closed regime would require independent
+verification of the joint integral domain and endpoint identity; see
+Section~\ref{sec:supp-localization}. In a trading interpretation of
+\eqref{eq:supp-pair-integral}, $f_t$ covers $X_{t-}\to X_t$ and
+$g_t$ covers $X_t\to X_{t+}$. Distinct holdings require a trading rule
+permitting rebalancing at $X_t$ before the right jump, with a
+self-financing cash adjustment. Here $f=g=\varphi$, so the same
+predictable holding covers both jumps without such rebalancing.
+
+\subsection{Pricing laws and deflation}
+\label{sec:supp-laws}
+
+Changing filtration and changing probability are distinct operations.
+Fix $Q\sim\Pp$, and let $Z_T$ be the density of its restriction to
+$\mathcal F_T$ relative to that of $\Pp$, with
+$\E_{\Pp}Z_T=1$ and $Z_T>0$ almost surely. The original density
+process and its lift are
+\begin{equation}\label{eq:supp-lifted-density}
+Z_t=\E_{\Pp}[Z_T\mid\mathcal F_t],\qquad
+Z^+_t=\E_{\Pp}[Z_T\mid\mathcal F_{t+}].
+\end{equation}
+Thus $Z^+$ is the density process of the same law on the lifted
+filtration and its usual augmentation. The terminal extension gives
+$Z^+_T=Z_T$; earlier, $Z^+$ need not equal $Z$, because the
+conditioning information can differ. Equality of their initial values
+is not needed for this assertion.
+
+For a closed optional $Q$-martingale $X$,
+\[
+Z_tX_t=\E_{\Pp}[Z_TX_T\mid\mathcal F_t],
+\]
+also at original stopping times. The terminal product is integrable
+because $\E_{\Pp}[Z_T|X_T|]=\E_Q|X_T|<\infty$. Taking right
+limits yields
+\begin{equation}\label{eq:supp-lifted-deflation}
+Z^+_tX^+_t=\E_{\Pp}[Z_TX_T\mid\mathcal F_{t+}],\qquad
+X^+_t=\E_Q[X_T\mid\mathcal F_{t+}].
+\end{equation}
+A true density $Z$ for which $ZX$ is a closed optional
+$\Pp$-martingale therefore gives the closed lifted martingale
+$Z^+X^+$. The same individual pricing law remains valid after lifting.
+This does not identify the \emph{full} pricing families: the lifted
+market can admit additional laws, as Example~\ref{ex:pricing-family}
+shows. Nor does an arbitrary positive local-martingale deflator supply
+the normalized terminal density used here.
+
+The main note's \emph{A common representation} corollary consequently
+starts with one lifted pair for a specified family. Separate
+decompositions under individual probabilities do not establish that
+their integrands or costs agree. A classical uniform decomposition
+theorem can provide a common pair when its full-family hypotheses
+hold for the lifted market \citep{Kramkov1996,FoellmerKabanov1998,StrickerYan1998,Jacka2012}.
+Neither lifting nor projection alone deduces those hypotheses from
+original-filtration tests.
+
+The main note's \emph{Uniform transfer of terminal $L^1$ convergence}
+lemma supplies a sufficient way to check the terminal approximation
+across the family. Fix $Q_0\in\mathcal Q$, let
+$Z_T^Q=dQ/dQ_0|_{\mathcal F_T}$, and suppose, for some $r>1$,
+\[
+M_r:=\sup_{Q\in\mathcal Q}\E_{Q_0}[(Z_T^Q)^r]<\infty,
+\qquad s=\frac{r}{r-1}.
+\]
+For an $\mathcal F_T$-measurable error $\xi_n\in L^s(Q_0)$,
+H\"older's inequality gives
+\begin{equation}\label{eq:supp-uniform-terminal-control}
+\sup_{Q\in\mathcal Q}\E_Q|\xi_n|
+\le M_r^{1/r}\|\xi_n\|_{L^s(Q_0)}.
+\end{equation}
+Thus $L^s(Q_0)$ convergence of the terminal gain errors to zero
+implies terminal $L^1(Q)$ convergence uniformly over $Q\in\mathcal Q$.
+This moment condition is sufficient, not necessary: checking the
+terminal condition separately under each law is enough for the
+gain-projection argument. Equivalence alone transfers the ucp limit of
+one common sequence of elementary gains to each fixed equivalent law
+on a finite horizon; it does not transfer terminal $L^1$ convergence.
+The moment bound does not replace the other hypotheses, including
+closedness, the cost conditions and any component-integral
+identification being asserted.
+
+The deflated formulation of Abdelghani and Melnikov
+\citep{AbdelghaniMelnikov2019} requires a further distinction. Applying
+the projection theorem under $\Pp$ to $ZY$ in place of $Y$, when its
+closedness and integrability hypotheses hold, gives a cost belonging
+to that deflated balance. Recovering an original-price self-financing
+representation additionally requires the product formula, the cash
+coordinate in $(Z,ZX)$ and the transformed cost. Substitution alone
+does not supply it.
+
+\subsection{Increasingness and vanishing compensation}
+\label{sec:supp-compensation}
+
+Increasingness is distinct from vanishing compensation. Write
+$C^+=M+A$ for its normalized classical class-$(D)$ Doob--Meyer
+decomposition on $\G$, with $M_0=A_0=0$. Under the integrability
+assumptions of the main note, the increasing process $C^+$ is of
+class $(D)$, and this classical decomposition is available. The
+predictable $A$ has an original-predictable version, so
+${}^oC^+={}^oM+A$. The martingale ${}^oM$ vanishes exactly when
+$M=0$, since its right-limit lift is $M$. Classical uniqueness
+identifies this with predictable $C^+$.
+
+An optional increasing process need not be predictable. Thus showing
+that a projected process increases is different from showing that its
+martingale component in a specified predictable-compensator
+decomposition vanishes. Eliminating ${}^oM$ also does not eliminate
+the value correction $K$. Example~\ref{ex:value-gap} has a
+deterministic predictable lifted cost and still produces a negative
+left jump through $K$. Section~\ref{sec:supp-filtering} examines the
+separate compensation required when filtering an increasing cost.
+
+\subsection{Closedness and the scope of localization}
+\label{sec:supp-localization}
+
+The classical uniform decomposition theorem permits closed price
+martingales when its other hypotheses hold, but guarantees only a
+local-martingale gain in general \citep[Theorem~2.1]{Kramkov1996}.
+Closedness of the price alone does not imply closedness of its
+stochastic integral. The main note's projection proofs use
+conditional expectations of integrable terminal values. For example,
+closedness of the lifted gain gives
+$L_t=\E_Q[L_T\mid\mathcal G_t]$ on $[0,T]$. A local martingale
+need not satisfy this identity, even if its terminal value is
+integrable. Merely replacing closedness by a local-martingale
+assumption would therefore leave that step unjustified.
+
+Galchuk's optional calculus does provide localization. It uses
+stopping times in the wide sense, namely stopping times for $\Fp$
+\citep[Definitions~1.2 and~1.4]{Galchuk1982}. In this definition,
+an optional local martingale $X$ agrees with closed optional
+martingales $X^{(n)}$ on the intervals $[0,R_n]$, where
+$R_n\uparrow\infty$ and $\E_Q|X_{R_n+}|<\infty$ for each $n$
+\citep[Definition~1.3]{Galchuk1985}. The times $R_n$ need not be
+stopping times for the original filtration $\F$.
+
+Applying the main note's argument through this localization would
+require checking its hypotheses for the entire decomposition on each
+interval: the standing cost regularity assumptions, the strong
+class-$(D)$ property, cost integrability, closed gains and the two
+approximation conditions \eqref{eq:supp-approximation}. To identify
+the resulting gain as a component integral, both original component
+domains and convergence to that integral must also be verified.
+The resulting representations would
+also have to agree on overlaps. The main note proves the
+closed-martingale result; this discussion identifies what remains
+to establish a localized counterpart. Even a local representation
+would not by itself give the global conditional-expectation and
+class-$(D)$ conclusions of that result.

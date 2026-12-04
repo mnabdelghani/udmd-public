@@ -3,11 +3,14 @@
 **Mohamed Abdelghani and Alexander Melnikov**
 
 Author preprint prepared for *Stochastics: An International Journal of
-Probability and Stochastic Processes*. This repository contains the short
-paper, its filtering and numerical supplement, and reproducible code. Only
+Probability and Stochastic Processes*. This repository contains the
+revised paper, its expanded public supplement, and reproducible code. Only
 the main paper is intended for journal submission; the supplement remains
 public additional reading. This is not a journal acceptance or a record of
-submission.
+submission. At the author's request on 4 December 2026, the supplied
+11-page manuscript and its matching 19-page supplement were restored.
+The later expanded proof revision is preserved separately for possible use
+after reviewer comments.
 
 - [Read the main paper](output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf)
 - [Read the supplement](output/pdfs/supplement.pdf)
@@ -17,9 +20,16 @@ submission.
 
 The note identifies the cost produced by optional projection of a lifted
 decomposition and states when that cost is increasing. It justifies projection
-of the integral under explicit approximation and integrability assumptions.
-The supplement explains projection and compensation under reduced observations,
-and distinguishes martingale compensation from representation by trading.
+of the limiting gain under explicit closed-martingale and approximation assumptions.
+The main paper contains the cost theorem, gain-projection proposition,
+terminal-convergence transfer lemma and common-representation corollary. Its
+conclusion links to the public supplement. The supplement collects the seven analytical
+examples, further discussion of pathwise descent, approximation, probability
+laws and localization, filtering applications, and numerical experiments. Its
+examples identify the main result or hypothesis they illustrate. The main
+proofs state their own hypotheses; the supplement distinguishes the limiting
+projected gain from the additional component-integral identification and explains
+the limits of extending it to general optional semimartingales.
 
 ## Layout
 

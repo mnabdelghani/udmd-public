@@ -6,6 +6,7 @@ output/build/
 output/logs/
 output/smoke/
 output/submission/
+archive/
 *.synctex.gz
 *.aux
 *.blg

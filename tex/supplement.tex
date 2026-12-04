@@ -6,22 +6,24 @@
 \numberwithin{equation}{section}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
-\hypersetup{pdftitle={Supplement: filtering and numerical illustrations for the uniform Doob--Meyer decomposition},pdfauthor={Mohamed Abdelghani and Alexander Melnikov},pdfsubject={Supplementary material to the UDMD projection note}}
+\hypersetup{pdftitle={Supplement: explanations, examples, filtering and numerical illustrations for the uniform Doob--Meyer decomposition},pdfauthor={Mohamed Abdelghani and Alexander Melnikov},pdfsubject={Supplementary material to the UDMD projection note}}
 \begin{document}
-\title{Supplement to ``A Note on the Uniform Doob--Meyer Decomposition of Optional Supermartingales'': filtering and numerical illustrations}
+\title{Supplement to ``A Note on the Uniform Doob--Meyer Decomposition of Optional Supermartingales''}
 \input{authors}
 \maketitle
 \begin{abstract}
-This supplement explains conditional estimation after reducing information, including the martingale contribution created by projecting a cost process. It distinguishes the resulting probabilistic decomposition from representation through an observed trading integral. Exact finite-state calculations and synthetic simulations illustrate the cost-jump conditions, the value correction, and the effect of incomplete observations. The experiments illustrate stated identities and assumptions; they do not prove general existence or market completeness.
+This supplement gives further explanations and examples for the projected-consumption theorem, integral-projection proposition, terminal-convergence transfer lemma and common-representation corollary in the main note. It specifies the regularity assumptions used for the cost and distinguishes identification of a projected gain from its identification with a component stochastic integral. It also develops the relation to pathwise descent, sufficient approximation controls, the role of probability laws and the scope of localization. Seven analytical examples separate the assumptions and conclusions. A filtering application then explains the martingale contribution created by projecting a cost, followed by exact finite-state calculations and synthetic simulations. These illustrations do not establish unrestricted decomposition existence or market completeness.
 \end{abstract}
 
-The main note is available as \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf}{\texttt{Abdelghani\_Melnikov\_2026\_UDMD\_short.pdf}}. The source code, configurations and generated results for this supplement are available at \url{https://github.com/mnabdelghani/udmd-public}. This document supplements the main note; its filtering and numerical examples do not add assumptions to the note's theorems.
+The \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf}{main note} contains four formal statements with their proofs. This supplement is a separate public companion: the main proofs do not depend on it. The supplementary arguments state the hypotheses they use, including the additional conditions needed to identify a component integral. Its examples identify the main result or assumption that they illustrate. The source code, configurations and generated results are available at \url{https://github.com/mnabdelghani/udmd-public}.
 
+\input{supplement-discussion}
+\input{supplement-examples}
 \input{supplement-filtering}
 \input{supplement-numerics}
 
 \section*{Acknowledgment of assistance}
-The funding, competing-interest and generative-AI disclosures in the main note also apply to this supplement. AI assistance included exposition, examples and numerical software. All figures are drawn by the supplied plotting code from explicit inputs or simulated values.
+The funding and competing-interest disclosures in the main note also apply to this supplement. AI tools (GPT 6 Astra and Fable 5.2, with Codex for the public package) assisted with mathematical exploration, drafting and revising supplementary exposition, constructing examples, reference checks, simulation software development, and final \LaTeX{} preparation. The authors are responsible for the mathematical claims, verification and final content. All figures are drawn by the supplied plotting code from explicit inputs or simulated values.
 
 \bibliographystyle{tfq}
 \bibliography{udmd}

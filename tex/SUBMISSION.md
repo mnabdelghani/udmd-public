@@ -1,63 +1,64 @@
 # Stochastics preparation
 
-Prepared 2 December 2026 for author review. No submission has been made and no
-editor has been contacted.
+Updated 4 December 2026 after the author's instruction to archive the expanded
+revision, restore the manuscript they supplied, and proceed toward submission.
+No final journal submission has been made.
 
-**Journal:** *Stochastics: An International Journal of Probability and Stochastic
-Processes* (Taylor & Francis). **Editor:** Professor S. D. (Saul) Jacka, as listed
-in the [official journal information](https://www.tandfonline.com/action/journalInformation?journalCode=gssr20&show=instructions).
+## Selected manuscript
 
-The author copy uses the publisher's official Interact class and numeric Q
-bibliography style. The full current journal-specific Instructions for Authors
-could not be retrieved during preparation. Confirm the required reference
-variant, article type, abstract/keyword requirements and upload categories in
-the [current instructions](https://www.tandfonline.com/action/authorSubmission?journalCode=gssr20&page=instructions)
-before submission; the chosen layout is not a claim of complete venue compliance.
+The active main source is byte-for-byte the author-supplied version reviewed on
+3 December, SHA-256
+`b45ce61e6d00be8e5e3bc65e9ee611620681d7f286740d85c0fe798b3846017c`.
+It compiles to 11 pages. Its original wording, declarations and working-draft
+history line have been retained. The matching public supplement is 19 pages.
+The supplement is additional reading, not a journal upload.
+
+The 12-page clarified main paper, 20-page supplement, source dependencies,
+code, data, figures, results, viewer files and review records are preserved in
+`archive/2026-12-04-post-review-clarifications/repository/`. That archive has a
+verified SHA-256 manifest and is excluded from publication commits. It is being
+kept for possible use after reviewer comments, as requested by the author.
+The original `/home/mo/work/udmd` repository has not been changed.
+
+The prior [review](../output/submission/review-2026-12-03.txt) refers to the
+restored source hash. The later [clarification record](../output/submission/clarifications-2026-12-03.txt)
+now describes the archived revision, not the active submission candidate.
+Restoration does not insert those later mathematical clarifications into the
+selected manuscript.
 
 ## Prepared files
 
-- `output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf`: main manuscript.
-- `output/pdfs/supplement.pdf`: public additional examples, filtering applications
-  and numerical experiments, linked from the paper but not included in the
-  planned journal submission.
-- `tex/`: editable sources, bibliography and necessary publisher files.
-- `output/submission/stochastics-tex-source.zip`: portable main-paper-only
-  LaTeX/PDF package, created by `make package`.
-- `output/submission/udmd-reproducibility.zip`: code, synthetic inputs, outputs
-  and documents, created by the same command. These local ZIPs are not committed.
+- `output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf`: selected main manuscript.
+- `output/pdfs/supplement.pdf`: matching public additional material.
+- `output/submission/stochastics-tex-source.zip`: main PDF and portable source tree.
+- `output/submission/stochastics-portal-source.zip`: flat source package for the portal.
+- `output/submission/udmd-reproducibility.zip`: public-package reproduction files.
+- `output/submission/cover-letter-stochastics.pdf`: existing cover-letter draft.
+
+## Portal and declarations
+
+The saved Stochastics draft is 267286017. On 4 December the saved sign-in worked;
+the portal showed an incomplete draft and no uploaded manuscript files. Its
+mandatory AI declaration remains unchecked. Inspection also saved the incomplete
+draft with required-field errors; it did not complete a submission.
+
+On 4 December the corresponding author explicitly confirmed that they wrote
+the restored manuscript text themselves and that AI assisted only with
+exploration, references, code and formatting. Submission preparation uses that
+confirmed account for this selected version; no AI-drafted proof additions
+from the archived revision are included. The author has authorized submission.
+The cover letter was originally prepared with AI assistance for author review.
+No editorial inquiry has been authorized or sent, and no publisher preclearance
+is claimed.
+
+The publisher's [AI guidance](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/)
+was checked on 4 December. Retain an accurate disclosure and do not certify
+unperformed author checks or unresolved compliance. Refer to the
+[official journal instructions](https://www.tandfonline.com/action/authorSubmission?journalCode=gssr20&page=instructions)
+for upload requirements.
 
 The corresponding author's confirmed ORCID is
 [0000-0003-1612-5193](https://orcid.org/0000-0003-1612-5193).
-Funding, the employer disclaimer, the confirmed no-competing-interests statement,
-AI assistance and data/code availability appear in the manuscript. Do not invent
-an ORCID or email for the other author.
-
-## Remaining author decisions before upload
-
-1. Both authors should approve the mathematical statements, new supplement,
-   authorship details and declarations. The filtering supplement states its own
-   assumptions; it does not establish unrestricted existence of increasing
-   consumption or a universal trading representation.
-2. Resolve the AI-policy issue before submitting. The publisher's current
-   [AI manuscript guidance](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/)
-   prohibits AI first drafting of manuscript sections and permits specified
-   editorial and software assistance. This project's development history includes drafting
-   and substantive assistance with examples and software. Do not change that to
-   a copyediting-only declaration. Clarify eligibility with the journal based
-   on the actual workflow; disclosure alone does not establish compliance.
-   Confirm exact tool/version details and any author checks required by the
-   policy. Unperformed author checks must not be declared as completed.
-3. Prepare the authors' cover letter to Professor Jacka, identifying the relation
-   to the 2019 Stochastics paper, the precise additional projection conditions,
-   and the public repository of additional material. Confirm exclusive submission and coauthor
-   approval only when true. Use the journal homepage's current submission link.
-4. Submit only the main manuscript and its required source files. The filtering
-   and numerical supplement remains publicly accessible through the conclusion's
-   link; it is not being offered as journal supplementary material. The full
-   reproducibility ZIP retains both documents for public use.
-
-The public repository supplies the generated data, configurations and code named
-in the [data-availability statement](https://authorservices.taylorandfrancis.com/data-sharing/share-your-data/data-availability-statements/).
-Select a release/commit for the submitted version so reviewers can identify the
-exact source. The repository contains the authors' preprint, not a publisher's
-version of record.
+Coauthor approval, exclusive submission and no competing interests were
+previously confirmed by the corresponding author. Do not invent additional
+ORCID information or declarations.

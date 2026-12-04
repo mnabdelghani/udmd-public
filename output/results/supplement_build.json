@@ -1,7 +1,7 @@
 {
   "target": "supplement",
   "pdf": "output/pdfs/supplement.pdf",
-  "pdf_sha256": "75dc46944d0d90d301b971e9fbb8312ccb3be5410ef440faeadcc3b1026fb210",
+  "pdf_sha256": "19bea4e048906001f25a2317ac6add0553ba775ff6ca7669bcdbaa6f285c32cc",
   "source_sha256": {
     "output/figures/udmd_fig_projection.pdf": "af116fead0bfdb8ab49d161eaf893081c4d7737332bf01f1e81fb9f7ea6ffe25",
     "output/figures/udmd_old_filtered_paths.pdf": "ae3bcba6d0eb9cf80721712cd2e2a972a4c11f0e4379be1ce42188169ac69f01",
@@ -11,9 +11,11 @@
     "output/tables/udmd_finite_amplitude_rows.tex": "ed59bb0dcb5a3fcaa1de053c0cc5aa5bb200bdf0c265fbe165a51a21e9f5c946",
     "output/tables/udmd_numerical_macros.tex": "4f3da93542ff982f5cf490826e71628e4a40643914471e79b62ab015812d9603",
     "tex/authors.tex": "fb15020d68387ddb6fabdc362aa06f17c6e08f4206e9edc2fbbea4dee8e49be8",
+    "tex/supplement-discussion.tex": "569a3b6a52fce90d1fcbc7318b81fea7b7758f675596115459294a746041b431",
+    "tex/supplement-examples.tex": "bd8fcd2d02ca543f23f3c99d6191ed12996888abbabc490d81ec1b6eecd6bddd",
     "tex/supplement-filtering.tex": "b826cfbdccf4934e48f386ea305102eba598a069ddf0d91cb1982dcbca64eacd",
-    "tex/supplement-numerics.tex": "e4e56f069ebdc2f6b3358d2b3d3a9dbac3e8101fab784c6c71efc7ad90bf913f",
-    "tex/supplement.tex": "2ac21b41aed6d86f311a5fb2771a17aec1737888ce6d06208cfb2998a3c02536",
+    "tex/supplement-numerics.tex": "f8df03ccb3a451e12f277235f17caa93807bda0b9f944f0878b66ac5cb88e77b",
+    "tex/supplement.tex": "30ad6e038e8088ba29221d3a8f6e45dad81a47da32b6059c661e0fe950caea50",
     "tex/udmd-style.tex": "73ef20a4eb1482b4f426911ad9f4562e993e5ee9ecc77ce1e16b84d060cd5bbd",
     "tex/udmd.bib": "274ffb13fd77e413fdacae8dd9efee389ed0369afb58bda11039f631f2698cf8",
     "tex/vendor/interact/interact.cls": "d9603354ce657c9994fd76dbe0b1e539c22d674aad4bc82492b06d94b7cea0b0",

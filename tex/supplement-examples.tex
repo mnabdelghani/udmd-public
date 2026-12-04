@@ -1,0 +1,91 @@
+\section{Analytical examples for the main note}
+\label{sec:supp-examples}
+
+Each example isolates a requirement of one of the main note's four formal statements, identified by title below. We retain the standing regularity and strong-supermartingale hypotheses of Section~\ref{sec:supp-discussion} when applying the cost formulas. We work on $[0,2]$, with the constant terminal extension of that section.
+
+For Examples~\ref{ex:positive-jumps} and~\ref{ex:random-consumption}, take a three-point space with coordinate $\xi\in\{-1,0,1\}$ and probabilities $(1/4,1/4,1/2)$ under $\Pp$. Take $\mathcal F_t$ trivial for $t\le1$ and $\sigma(\xi)$ for $t>1$, and set $X_t=\xi\mathbf1_{\{t>1\}}$. The full equivalent martingale family for both $X$ and $X^+$ consists of $Q_q$ with probabilities $(q,1-2q,q)$, $0<q<1/2$. In both examples use $\varphi=\mathbf1_{(0,2]}$ and $Y=3+X-C$.
+
+\begin{example}[A uniform decomposition with both consumption jumps positive]
+\label{ex:positive-jumps} This example illustrates both the increasingness criterion in the main note's \emph{Projected consumption} theorem and the \emph{A common representation} corollary. Choose
+\[
+C_t=\tfrac12\mathbf1_{\{t\ge1\}}+\tfrac12\mathbf1_{\{t>1\}}.
+\]
+Then $C^+_t=\mathbf1_{\{t\ge1\}}$ and $Y^++C^+=3+\varphi\cdot X^+=3+X^+$ is closed under every $Q_q$. Projection gives $K_t=\tfrac12\mathbf1_{\{t=1\}}$ and recovers $C$. Both cost jumps are positive: $\Delta C_1=\Delta^+C_1=1/2$. Thus the two inequalities in \eqref{eq:supp-jump-criterion} hold with the same strategy and cost for the entire family.
+\end{example}
+
+\begin{example}[Random consumption with measure-dependent projections]
+\label{ex:random-consumption} This illustrates why the main note's \emph{A common representation} corollary concerns the recovered pair, even when its projected ingredients depend on the law. Instead choose $C_t=(1+\xi^2)\mathbf1_{\{t>1\}}$, so $C^+_t=(1+\xi^2)\mathbf1_{\{t\ge1\}}$ and the same lifted martingale balance holds. At time $1$, projection under $Q_q$ gives
+\[
+(\op C^+)_1=K_1=1+2q,\qquad C_1=(\op C^+)_1-K_1=0.
+\]
+After time $1$, $K=0$ and $C=C^+=1+\xi^2$. The projected lifted cost decreases on $\{\xi=0\}$, but the exact cost $C$ increases. Although the two projected terms depend on $q$, their difference is the same random consumption process for every $Q_q$.
+\end{example}
+
+In Examples~\ref{ex:positive-jumps} and~\ref{ex:random-consumption}, $Y\ge0$, and boundedness, closedness of $X$ and increasingness of $C$ give the strong-supermartingale and class-$(D)$ hypotheses under every $Q_q$. The paths of $Y$ are regulated and $C^+$ is c\`adl\`ag. The admitted component gains are $J=X$ and $L=X^+$; taking $\varphi^n=\varphi$ verifies \eqref{eq:supp-approximation} and their identification. Thus the consumption, integral-projection and common-representation conclusions hold.
+
+The terminal-convergence lemma applies to this entire pricing family as well. Relative to $Q_0=Q_{1/4}$, the three density values are $(4q,2-4q,4q)$, all bounded by $2$ for $0<q<1/2$. Hence the density-moment bound holds for every $r>1$; in these examples the terminal approximation errors are already zero. The same pathwise balance also holds under $\Pp$, where $X$ is a finite-variation optional semimartingale and $\E_{\Pp}\xi=1/4$, so it is not a martingale.
+
+\begin{example}[Projection can introduce a negative right jump]
+\label{ex:negative-right-jump} This illustrates failure of the upper bound in the main note's \emph{Projected consumption} theorem, even when its integral proposition applies. Let $\xi\in\{0,2\}$ be equiprobable under $Q$, with $\mathcal F_t$ trivial for $t\le1$ and $\sigma(\xi)$ for $t>1$. Set
+\[
+X_t=(\xi-1)\mathbf1_{\{t>1\}},\quad
+Y_t=2-\mathbf1_{\{t\ge1\}},\quad
+C^+_t=\xi\mathbf1_{\{t\ge1\}},\quad
+\varphi=\mathbf1_{(0,2]}.
+\]
+The process $X$ is a closed optional martingale and $Y^++C^+=2+\varphi\cdot X^+$ is closed. The integrand is already elementary, and $K=0$. Yet projection gives
+\[
+C_t=\begin{cases}0,&t<1,\\1,&t=1,\\\xi,&t>1.\end{cases}
+\]
+On $\{\xi=0\}$, $\Delta^+C_1=-1$ and the upper bound $C_1\le C^+_1$ fails. Thus the integral assumptions do not ensure increasing consumption. This is failure of the selected lifted pair: the alternative $\varphi=0$, $C=\mathbf1_{[1,2]}$ represents the same $Y$ with increasing cost.
+\end{example}
+
+\begin{example}[The original value can force a negative left jump]
+\label{ex:value-gap} This illustrates the value correction and possible failure of the lower bound in the main note's \emph{Projected consumption} theorem. It shows why an increasing lifted cost that is already $\F$-optional need not give increasing consumption for the original value process. Let $\xi\in\{-1,1\}$ be equiprobable, revealed at time $1$: $\mathcal F_t$ is trivial before $1$ and $\sigma(\xi)$ from $1$ onward. Take $X=0$, $\varphi=0$, $C^+_t=\mathbf1_{\{t\ge1\}}$, and
+\[
+Y_t=\begin{cases}1,&t<1,\\1+\xi,&t=1,\\0,&t>1.\end{cases}
+\]
+This is a nonnegative strong supermartingale and $Y^++C^+=1$. Although $C^+$ is already original-filtration optional and increasing,
+\[
+K_t=(1+\xi)\mathbf1_{\{t=1\}},\qquad
+C_t=1-Y_t,\qquad C_1=-\xi.
+\]
+There is no trading gain because $X=0$, so retaining the original value forces $Y=1-C$. On $\{\xi=1\}$, the values of $Y$ immediately before, at and immediately after time $1$ are $(1,2,0)$; the corresponding cost values are $(0,-1,1)$. The rise in value at time $1$ requires adding capital, which appears as a decrease in consumption. Specifically, $\Delta C_1=\Delta C^+_1-K_1=1-2=-1$, so the lower bound $C^+_{1-}\le C_1$ fails. Projection of $C^+$ itself causes no problem here; it is the correction needed to recover $Y_1$ that forces the negative left jump.
+
+Replacing only $Y_1$ by $1$ preserves the same right-limit value $Y^+$ and the same lifted cost $C^+$, but gives $C=\mathbf1_{(1,2]}$, an increasing left-continuous cost. Here $K=\mathbf1_{\{t=1\}}$ is still nonzero. Thus the lifted balance alone does not decide increasingness for the original value, and a nonzero correction $K$ does not by itself imply failure.
+\end{example}
+
+\begin{example}[Lifted integrability need not give component integrability]
+\label{ex:component-domain} This explains why lifted integrability alone does not establish the original component integrals for a general optional semimartingale. It also motivates the additional component-integral identification used in Section~\ref{sec:supp-approximation}; it does not contradict the main note's closed-martingale gain-projection proposition. On a one-point probability space with the trivial filtration, let $t_n=1-2^{-n}$ and set
+\[
+X_t=1+\sum_{n\ge1}2^{-n}\mathbf1_{\{t_n\}}(t),
+\qquad
+\varphi_t=\sum_{n\ge1}2^n\mathbf1_{\{t_n\}}(t).
+\]
+The process $X$ is regulated, optional and of finite variation, and $\varphi$ is predictable. Each left jump $2^{-n}$ is immediately reversed by a right jump $-2^{-n}$, so $X^+\equiv1$ and $\varphi\cdot X^+=0$. However, the original finite-variation components require absolute Stieltjes integrability, whereas
+\[
+\sum_{n\ge1}|\varphi_{t_n}|\,|\Delta X_{t_n}|
+=\sum_{n\ge1}|\varphi_{t_n}|\,|\Delta^+X_{t_n}|
+=\sum_{n\ge1}1=\infty.
+\]
+Thus $(\varphi,\varphi)\circ X$ is not admitted in the component domain. The formal endpoint correction $-\varphi\Delta^+X$ equals one at every $t_n$ and zero elsewhere, so it has no left limit at $1$. This example concerns general optional semimartingales; $X$ does not satisfy the closed-martingale hypothesis of the main note's \emph{Common approximation and integral projection} proposition.
+\end{example}
+
+\begin{example}[Regular approximation does not require a regular integrand]
+\label{ex:irregular-integrand} This illustrates the convergence of gains, without one-sided limits of the integrand, in the main note's \emph{Common approximation and integral projection} proposition. Let $X$ be Brownian motion with its usual filtration, and set $\varphi_t=\sin(1/(t-1))$ for $t\ne1$, with $\varphi_1=0$. This bounded deterministic predictable integrand has neither one-sided limit at $1$. Choose bounded deterministic elementary predictable $\varphi^n$ converging to $\varphi$ in $L^2([0,2],dt)$. The It\^o isometry and Doob's inequality give
+\[
+\E_Q\sup_{t\le2}\left|\int_0^t(\varphi^n_s-\varphi_s)\,dX_s\right|^2
+\le4\int_0^2|\varphi^n_s-\varphi_s|^2\,ds\longrightarrow0.
+\]
+The gains converge ucp and their terminal values converge in $L^2$, hence $L^1$. Since $X=X^+$ is continuous, these are the common approximations in the main note's \emph{Common approximation and integral projection} proposition. Here the gains converge ucp although $\varphi$ has neither one-sided limit at $1$. The deterministic elementary integrands themselves cannot converge ucp to $\varphi$. Indeed, each $\varphi^n$ is constant sufficiently close to $1$ from the left, whereas $\varphi$ takes both values $-1$ and $1$ arbitrarily close to $1$. Hence $\sup_{t\le2}|\varphi^n_t-\varphi_t|\ge1$ for every $n$. Their $L^2(dt)$ approximation is nevertheless sufficient for convergence of the Brownian gains.
+\end{example}
+
+\begin{example}[Lifting can enlarge the full pricing family]
+\label{ex:pricing-family} This explains why the main note's \emph{A common representation} corollary starts from a specified family and a common lifted pair. Let $\xi,\eta$ be independent random variables, each taking the values $-1$ and $1$ with probability $1/2$ under $\Pp$. Take $\mathcal F_t$ trivial for $t<1$, $\mathcal F_1=\sigma(\xi)$ and $\mathcal F_t=\sigma(\xi,\eta)$ for $t>1$, and put
+\[
+X_t=\xi\mathbf1_{\{t\ge1\}}+\eta\mathbf1_{\{t>1\}},\qquad
+Y_t=1+\xi\eta\mathbf1_{\{t>1\}}.
+\]
+For $X$ to be an original-filtration martingale, an equivalent law must satisfy $\E_Q\xi=0$ and $\E_Q[\eta\mid\xi]=0$. These conditions force the four probabilities to be $1/4$, so the full original pricing family is $\{\Pp\}$; $Y$ is a nonnegative closed martingale under this law. The lifted price $X^+$ has only the combined jump $\xi+\eta$, so it requires just $\E_Q(\xi+\eta)=0$. The equivalent law assigning probability $3/8$ to each equal-sign state and $1/8$ to each opposite-sign state meets that condition, but $\E_QY_2=3/2>Y_0=1$. Thus $Y^+$ fails the full lifted supermartingale test. Projection keeps each law fixed, but lifting can enlarge the pricing family; hence the common-lift hypothesis in the main note's \emph{A common representation} corollary.
+\end{example}
+
