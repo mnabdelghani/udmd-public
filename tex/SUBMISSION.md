@@ -37,10 +37,13 @@ selected manuscript.
 
 ## Portal and declarations
 
-The saved Stochastics draft is 267286017. On 4 December the saved sign-in worked;
-the portal showed an incomplete draft and no uploaded manuscript files. Its
-mandatory AI declaration remains unchecked. Inspection also saved the incomplete
-draft with required-field errors; it did not complete a submission.
+The saved Stochastics draft is 267286017. On 4 December the saved sign-in worked.
+A submission attempt completed the Manuscript and Subject steps and reported
+checking the required declarations using the author's confirmed account below.
+The browser tool could not operate the portal's custom file-upload control;
+no manuscript upload or final submission was confirmed. Author-contribution
+roles and remaining author/funding fields must be completed before submission.
+The private submission record contains the latest draft-state observations.
 
 On 4 December the corresponding author explicitly confirmed that they wrote
 the restored manuscript text themselves and that AI assisted only with

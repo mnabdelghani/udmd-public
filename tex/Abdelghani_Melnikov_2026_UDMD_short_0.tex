@@ -1,0 +1,249 @@
+\documentclass[]{interact}
+\input{udmd-style}
+\hypersetup{pdftitle={A Note on the Uniform Doob--Meyer Decomposition of Optional Supermartingales},pdfauthor={Mohamed Abdelghani and Alexander Melnikov},pdfsubject={Preprint prepared for Stochastics},pdfkeywords={uniform optional decomposition, unusual filtrations, optional projection}}
+\begin{document}
+
+\title{A Note on the Uniform Doob--Meyer Decomposition of Optional Supermartingales} \input{authors} \history{Working draft for author rewriting; 3 December 2026} \maketitle
+
+\begin{abstract}
+We study optional projection of a lifted uniform Doob--Meyer decomposition on a filtration without right continuity. Under closed-martingale and class-$(D)$ assumptions, projection represents the original value as a closed optional martingale minus a cost process that is a strong submartingale. We characterize when this cost is increasing through equivalent inequalities for its values and its left and right jumps. A common elementary approximation, with terminal $L^1$ convergence and uniform convergence on compacts in probability (ucp) of the optional gains, identifies the projected stochastic integral without requiring path regularity of the integrand. For a common lifted pair, the resulting representation is uniform over the specified equivalent probabilities.
+\end{abstract}
+\begin{keywords}
+Uniform Doob--Meyer decomposition; optional supermartingale; optional projection; stochastic integration; increasing consumption
+\end{keywords}
+\begin{amscode}
+60G44; 60G48; 60H05
+\end{amscode}
+
+\section{Introduction}
+\label{sec:introduction}
+
+The classical uniform Doob--Meyer decomposition represents a value process as
+\begin{equation}\label{eq:classical}
+Y=Y_0+\varphi\cdot X-C,
+\end{equation}
+with one predictable integrand $\varphi$ and one adapted increasing process $C$ for the specified family of equivalent pricing probabilities. Its existence follows from the appropriate full-family supermartingale tests, rather than from a supermartingale property under a single law; see \citep{Kramkov1996,FoellmerKabanov1998,StrickerYan1998,Jacka2012}. Uniformity concerns the common representation, not uniqueness of the pair.
+
+On a filtration without right continuity, a natural construction first obtains a decomposition of the right-limit processes and then projects onto the original filtration. This is the route considered in Abdelghani and Melnikov \citep[Theorem~3.1]{AbdelghaniMelnikov2019}. The present note specifies conditions under which that construction gives increasing consumption. These are additional conditions for the projection step; they are not inferred here from the hypotheses stated in that theorem. An increasing lifted cost alone does not ensure that the cost recovered on the original filtration is increasing.
+
+We identify the exact cost recovered by projection and characterize when it is increasing. A common elementary approximation then identifies the projected gain with the original optional stochastic integral. Finally, for one common lifted pair, we obtain the same original representation under the reference probability and the specified equivalent pricing probabilities. Existence of a common lifted pair satisfying these conditions is not deduced from the original-filtration supermartingale tests alone.
+
+\section{Preliminaries and Framework}
+\label{sec:framework}
+
+Fix a finite horizon $T$ and a complete ambient probability space $(\Omega,\mathcal F,Q)$. Let $\F=(\mathcal F_t)$ be a filtration, without completeness or right continuity assumed. Write $\Fp=(\mathcal F_{t+})$ and let $\G$ be its usual augmentation. Processes and filtrations are extended constantly after $T$. Expectations and projections are under $Q$ unless specified otherwise. Following \citep{AbdelghaniMelnikov2019}, $X,Y,\varphi,C$ denote the price, value, integrand and cost. The price may be vector-valued, with $\varphi$ a row vector; values and costs are real-valued.
+
+A process is \emph{regulated} if its paths have finite right limits on $[0,T)$ and finite left limits on $(0,T]$. For such a process $W$, write
+\[
+W^+_t=W_{t+},\qquad
+\Delta W_t=W_t-W_{t-},\qquad
+\Delta^+W_t=W_{t+}-W_t.
+\]
+Thus $\Delta$ denotes a left jump and $\Delta^+$ a right jump. Initial right jumps are excluded in the statements below; the terminal extension sets $W_{T+}=W_T$.
+
+An $\F$-stopping time $\tau$ satisfies $\{\tau\le t\}\in\mathcal F_t$ for every $t$. All stopping times used below take values in $[0,T]$, unless stated otherwise. We use the optional projection and section theory on general filtrations \citep{DellacherieMeyer75,DellacherieMeyer1982}, together with the optional versions and calculus of Galchuk \citep{Galchuk1978,Galchuk1981,Galchuk1982,Galchuk1985}. In particular, at every $\F$-stopping time $\tau\le T$ for which the projection is defined,
+\begin{equation}\label{eq:projection}
+(\op W)_\tau=\E_Q[W_\tau\mid\mathcal F_\tau].
+\end{equation}
+We fix the optional versions supplied by these constructions. Unless explicitly restricted to stopping times, process identities hold up to indistinguishability. A simultaneous pathwise inequality means outside one null set.
+
+A closed optional martingale $M$ has an integrable terminal variable $\xi$ such that $M_\tau=\E_Q[\xi\mid\mathcal F_\tau]$ at every such stopping time. This is Galchuk's optional-martingale class \citep[Definition~1.2]{Galchuk1985}; its members have regulated versions. An optional strong supermartingale $Y$ satisfies
+\[
+\E_Q[Y_\tau\mid\mathcal F_\sigma]\le Y_\sigma
+\quad(\sigma\le\tau\le T),
+\]
+with integrability at all $\F$-stopping times. Here class $(D;\F)$ means uniform integrability of this family of values. The reverse inequality defines an optional strong submartingale. All class-$(D)$ assertions below use these original stopping times.
+
+We call $W\mapsto W^+$ the \emph{right-limit lift}: this pathwise operation replaces a regulated $\F$-optional process by its c\`adl\`ag right-limit process on $\Fp$. For a closed optional martingale with terminal variable $\xi$, it also has the conditional-expectation description
+\[
+M_t=\E_Q[\xi\mid\mathcal F_t],\qquad
+M^+_t=\E_Q[\xi\mid\mathcal F_{t+}].
+\]
+The lift has a closed $\G$-martingale version; conversely, projection of a closed $\G$-martingale is closed on $\F$. These standard facts follow from \citep{Galchuk1978}, the tower property and reverse martingale convergence. In particular,
+\begin{equation}\label{eq:centered-right-jump}
+\E_Q[M_{\tau+}\mid\mathcal F_\tau]=M_\tau,\qquad
+\E_Q[\Delta^+M_\tau\mid\mathcal F_\tau]=0.
+\end{equation}
+Closedness supplies the integrability used in these unlocalized identities.
+
+For an optional semimartingale in Galchuk's calculus, write $X=X_0+X^r+X^g$, where the $r$-component is c\`adl\`ag and the $g$-component is left-continuous with right limits. The admitted predictable--optional integral is
+\begin{equation}\label{eq:pair-integral}
+(f,g)\circ X_t
+=\int_{(0,t]}f_s\,dX^r_s+\int_{[0,t)}g_s\,dX^g_{s+}.
+\end{equation}
+The second term is the optional component integral, not an ordinary It\^o integral with an arbitrary optional integrand. For the martingale components, we use the domain and construction of Galchuk \citep[Theorem~2.3]{Galchuk1985}. Together with the finite-variation integrals, these give
+\begin{equation}\label{eq:integral-jumps}
+\Delta((f,g)\circ X)=f\Delta X,\qquad
+\Delta^+((f,g)\circ X)=g\Delta^+X.
+\end{equation}
+Finite-variation components require absolute Stieltjes integrability, and martingale components require their stated integral-domain conditions.
+
+The integrand $\varphi$ below is assumed $\F$-predictable. Since predictable processes are optional, it is measurable for both slots of $(\varphi,\varphi)\circ X$. No one-sided limits of $\varphi$ are required, but both component integrals must be admitted. Section~\ref{sec:integral} supplies the additional conditions identifying this integral with the projected lifted gain.
+
+\section{Projection of increasing processes}
+\label{sec:residual}
+
+Start with a lifted balance $Y^++C^+=y_0+\varphi\cdot X^+$, where $C^+$ is increasing and the gain is closed. Its projection represents ${}^oY^+$, which need not equal $Y$. Retaining the original value determines the cost:
+\begin{equation}\label{eq:residual-definitions}
+K=Y-\op Y^+,\qquad
+C=\op C^+-K.
+\end{equation}
+Restoring $Y$ therefore requires subtracting $K$ from the projected cost. The theorem identifies $C$ without using the gain representation; Section~\ref{sec:integral} addresses that step. The notation $C^+$ initially names the given lifted cost; the theorem shows that it is the right limit of $C$.
+
+\begin{theorem}[Projected consumption]
+\label{thm:residual} Let $Y$ be a regulated optional strong $Q$-supermartingale of class $(D;\F)$, with $Y_{0+}=Y_0=y_0$. Let $C^+$ be $\G$-adapted, c\`adl\`ag and increasing, with $C^+_0=0$ and $\E_Q C^+_T<\infty$, and suppose
+\begin{equation}\label{eq:lifted-balance}
+Y^++C^+\quad\text{is a closed $\G$-martingale}.
+\end{equation}
+For $K,C$ in \eqref{eq:residual-definitions}, $K\ge0$ and $Y+C$ is a closed optional martingale. The process $C$ is a regulated optional strong submartingale of class $(D;\F)$, with
+\begin{equation}\label{eq:residual-identities}
+C_0=0,\qquad C_{t+}=C^+_t,\qquad C_{t-}=C^+_{t-}.
+\end{equation}
+The right-limit identity holds for $0\le t\le T$, and the left-limit identity for $0<t\le T$. It is increasing if and only if, outside one null set,
+\begin{equation}\label{eq:sandwich}
+C^+_{t-}\le C_t\le C^+_t\qquad(0<t\le T).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Temporarily write $N={}^o(Y^++C^+)$. Optional sampling and the tower property show that $N$ is closed by $Y_T+C^+_T$. Its right-limit lift is therefore $N^+=Y^++C^+$. For $\tau_n=(\tau+1/n)\wedge T$, the strong supermartingale inequality and class $(D;\F)$ give
+\[
+\E_Q[Y_{\tau+}\mid\mathcal F_\tau]
+=\lim_n\E_Q[Y_{\tau_n}\mid\mathcal F_\tau]\le Y_\tau
+\]
+in $L^1$. Optional section yields $K\ge0$. Linearity gives $Y+C=N$, so $C=N-Y$ is a regulated strong submartingale of class $(D;\F)$. Taking right limits gives $C_{t+}=N_{t+}-Y_{t+}=C^+_t$; the initial normalization gives $C_0=0$.
+
+For completeness, fix a regulated path and let $\ell=C_{t-}$. Given $\varepsilon>0$, choose $\delta>0$ such that $|C_u-\ell|<\varepsilon$ for $t-\delta<u<t$. For fixed $s$ in this interval, let $u\downarrow s$ while $u<t$. Then $|C^+_s-\ell|\le\varepsilon$; letting $s\uparrow t$ proves $C^+_{t-}=C_{t-}$. This does not identify $C_t$ with either limit.
+
+If $C$ increases, its value lies between its left and right limits, giving \eqref{eq:sandwich}. Conversely, that condition gives
+\[
+C_s\le C^+_s\le C^+_{t-}\le C_t\qquad(0<s<t\le T).
+\]
+Since $C_0=0$ and $C^+_{t-}\ge0$, it also covers $s=0$.
+\end{proof}
+
+The cost in Theorem~\ref{thm:residual} retains the original value $Y$. Using only ${}^oC^+$ would instead represent ${}^oY^+=Y-K$. At every stopping time $\tau$,
+\begin{equation}\label{eq:value-gap}
+K_\tau=-\E_Q[\Delta^+Y_\tau\mid\mathcal F_\tau]\ge0.
+\end{equation}
+Thus $K$ records the conditional mean decrease across the right jump. It can be nonzero even on a right-continuous filtration.
+
+By \eqref{eq:residual-identities}, $C^+_-=C_-$ is $\F$-predictable on $(0,T]$, so ${}^oC^+=C^+_-+{}^o(\Delta C^+)$. Subtracting the inherited limits gives
+\begin{equation}\label{eq:jump-split}
+\Delta C={}^o(\Delta C^+)-K,\qquad
+\Delta^+C=\Delta C^+-{}^o(\Delta C^+)+K.
+\end{equation}
+In particular,
+\begin{equation}\label{eq:total-cost-jump}
+\Delta C_t+\Delta^+C_t=\Delta C^+_t\ge0.
+\end{equation}
+This controls only the net change across the two original jumps. Increasingness requires each jump separately to be nonnegative, equivalently
+\begin{equation}\label{eq:jump-criterion}
+0\le {}^o(\Delta C^+)_t-K_t\le\Delta C^+_t\qquad(0<t\le T)
+\end{equation}
+simultaneously outside one null set. The lower bound excludes a negative left jump; the upper bound excludes a negative right jump. They are sufficient here because $C^+$ is increasing and the comparison in the proof orders all values of $C$. Nonnegative jumps alone would not exclude a continuous decrease in a general regulated process.
+
+Two sufficient cases are immediate. If $K=0$ and $C^+$ is indistinguishable from an $\F$-optional process, then $C=C^+$. If $C$ is left-continuous, then $C=C^+_-$ and it increases. These conditions must be verified; neither follows solely from existence of the lifted pair.
+
+\section{Projection of stochastic integrals}
+\label{sec:integral}
+
+The preceding theorem uses only a closed lifted balance. To obtain a trading representation, its projected martingale must also be identified as the original optional integral. The following proposition separates the two convergences needed for this step.
+
+We write $W^n\to W$ \emph{ucp} (uniformly on compact time intervals in probability) if, on our fixed horizon,
+\[
+Q\!\left(\sup_{0\le t\le T}|W^n_t-W_t|>\varepsilon\right)
+\longrightarrow0\qquad\text{for every }\varepsilon>0.
+\]
+Thus the largest error over $[0,T]$ tends to zero in probability. For optional martingales, the corresponding maximal-probability estimate is used by Galchuk \citep[\S4, p.~446]{Galchuk1981}.
+
+A bounded finite elementary predictable integrand has the form
+\[
+\varphi^n=\sum_{k=0}^{m_n-1}h^n_k\mathbf1_{(\tau^n_k,\tau^n_{k+1}]},
+\]
+where $0=\tau^n_0\le\cdots\le\tau^n_{m_n}=T$ are $\F$-stopping times and each $h^n_k$ is bounded and $\mathcal F_{\tau^n_k}$-measurable. These processes are left-continuous on $(0,T]$; the value at zero contributes no gain because initial right jumps are excluded.
+
+\begin{proposition}[Common approximation and integral projection]
+\label{prop:integral} Let $X$ be a regulated closed optional $Q$-martingale with $X_{0+}=X_0$. Let $\varphi$ be $\F$-predictable, integrable against $X^+$ on $\G$, and admitted in both original component domains in \eqref{eq:pair-integral}. Set $L=\varphi\cdot X^+$ and $J=(\varphi,\varphi)\circ X$, and suppose $L$ is closed. Assume that bounded finite elementary, left-continuous $\F$-predictable integrands $\varphi^n$ have admitted pair integrals $J^n=(\varphi^n,\varphi^n)\circ X$ and
+\begin{equation}\label{eq:approximation}
+(\varphi^n\cdot X^+)_T\longrightarrow L_T\quad\text{in }L^1(Q),
+\qquad J^n\longrightarrow J\quad\text{ucp on }[0,T].
+\end{equation}
+Then $J$ is a closed optional martingale and
+\begin{equation}\label{eq:projected-gain}
+J=\op L,\qquad
+J_\tau=\E_Q[L_T\mid\mathcal F_\tau],\qquad J^+=L.
+\end{equation}
+If, in addition, the lifted balance in Theorem~\ref{thm:residual} is $Y^++C^+=y_0+L$, then
+\begin{equation}\label{eq:optional-balance}
+Y=y_0+(\varphi,\varphi)\circ X-C.
+\end{equation}
+Its residual is increasing precisely under \eqref{eq:sandwich}, or equivalently \eqref{eq:jump-criterion}.
+\end{proposition}
+
+\begin{proof}
+Put $L^n=\varphi^n\cdot X^+$. Because $\varphi^n$ is bounded and finite elementary and $X^+$ is closed, $L^n$ is a closed $\G$-martingale. Keeping the endpoints $(0,t]$ and $[0,t)$ in the elementary integrals gives
+\begin{equation}\label{eq:elementary-endpoints}
+L^n_\tau=J^n_\tau+\varphi^n_\tau\Delta^+X_\tau.
+\end{equation}
+For one interval $(a,b]$ with an $\mathcal F_a$-measurable coefficient, this identity says that the lifted gain includes the right jump at its current endpoint, whereas the original gain excludes it; both gains start from $X_{a+}$, since the right jump at $a$ has coefficient zero. Linearity gives the identity for finite elementary integrands; the same endpoint accounting applies to stopping-time intervals. There is no initial right-jump term.
+
+Boundedness of $\varphi^n_\tau$, \eqref{eq:centered-right-jump}, and optional sampling of $L^n$ therefore imply
+\[
+J^n_\tau=\E_Q[L^n_\tau\mid\mathcal F_\tau]
+=\E_Q[L^n_T\mid\mathcal F_\tau].
+\]
+Conditional expectation is an $L^1$ contraction, so
+\[
+\E_Q\left|J^n_\tau-\E_Q[L_T\mid\mathcal F_\tau]\right|
+\le\E_Q|L^n_T-L_T|\longrightarrow0.
+\]
+The ucp convergence in \eqref{eq:approximation} also gives $J^n_\tau\to J_\tau$ in probability. Uniqueness of the probability limit identifies $J_\tau$ at every $\F$-stopping time. Optional section yields $J=\op L$, and the closed lifting identity gives $J^+=L$. Finally projection gives $Y+C=y_0+J$, so Theorem~\ref{thm:residual} gives \eqref{eq:optional-balance} and its increasingness criterion.
+\end{proof}
+
+The convergence in \eqref{eq:approximation} is convergence of \emph{gains}. It does not assert ucp convergence of $\varphi^n$ to $\varphi$, or existence of one-sided limits of $\varphi$. A predictable integrand can be used in both slots without being regular, but its component integrals still have to exist. Moreover, convergence in probability alone does not justify taking a conditional expectation through a limit. The terminal $L^1$ condition supplies exactly that additional control. It also implies $L^n\to L$ ucp, by the martingale maximal inequality applied to $L^n-L$.
+
+\section{Uniformity}
+\label{sec:uniformity}
+
+Projection keeps each probability $Q$ fixed. If $X$ is a closed optional $Q$-martingale, its lift is the closed martingale $X^+_t=\E_Q[X_T\mid\mathcal F_{t+}]$. This preserves the individual pricing law, but does not identify the full original and lifted pricing families: the lift may admit additional laws.
+
+For a specified family, the next statement assumes that a common lifted pair has already been obtained. It identifies when projection preserves this common representation on the original filtration.
+
+\begin{corollary}[A common representation]
+\label{cor:uniformity} Let $\mathcal Q$ be a nonempty family of probabilities equivalent to $\Pp$. Suppose one lifted pair $(\varphi,C^+)$ satisfies
+\begin{equation}\label{eq:common-lift}
+Y^+=y_0+\varphi\cdot X^+-C^+,
+\end{equation}
+and that Theorem~\ref{thm:residual} and Proposition~\ref{prop:integral} apply under every $Q\in\mathcal Q$ to these processes, with the same initial value and lifted pair. Suppose the original pair integral has a common admitted version $J=(\varphi,\varphi)\circ X$ under these laws and under $\Pp$. Then
+\begin{equation}\label{eq:uniform-balance}
+Y=y_0+J-C,\qquad C=y_0+J-Y,
+\end{equation}
+with the same $\varphi,J,C$ under all these probabilities and $C_{t+}=C^+_t$. The process $C$ is a strong submartingale under every $Q\in\mathcal Q$. If the sandwich \eqref{eq:sandwich} holds under one member of $\mathcal Q$, then $C$ is increasing under $\Pp$ and every $Q\in\mathcal Q$.
+\end{corollary}
+
+\begin{proof}
+Define $C=y_0+J-Y$ once. Under each $Q$, Proposition~\ref{prop:integral} identifies the projected gain with $J$, and Theorem~\ref{thm:residual} gives the strong submartingale property of this same $C$. Fixing one $Q_0\in\mathcal Q$ supplies its regulated version and endpoint identities. Equivalence transfers their common exceptional set, and the sandwich when it holds, to every law in question, including $\Pp$. The common admitted domain identifies the gain in each law. Equivalence preserves ucp convergence on the finite horizon, but does not assert the $L^1$ conditions under a different law.
+\end{proof}
+
+This formulation starts from a common lifted pair. Constructing separate decompositions under individual probabilities does not establish that their integrands or costs agree. A classical uniform decomposition theorem can provide the common pair when its full-family hypotheses hold for the lifted market. This note does not deduce those hypotheses from original-filtration tests alone, or establish unrestricted existence of a pair satisfying the increasingness criterion.
+
+Under the reference law $\Pp$, the price $X$ may be a semimartingale rather than a martingale. Once $C$ is increasing and the common integral is admitted, \eqref{eq:uniform-balance} also makes $Y$ an optional semimartingale under $\Pp$. It need not be a $\Pp$-supermartingale. Uniformity preserves the representation and its increasing cost; the martingale and supermartingale properties remain law-dependent. No uniqueness of the optional cost or of the integrand is asserted.
+
+The results use closed gains and integrable terminal values. Closedness of the price alone does not ensure closedness of its integral; the classical uniform theorem generally gives only a local-martingale gain \citep[Theorem~2.1]{Kramkov1996}. No localized extension is asserted here.
+
+\section{Conclusion}
+
+Projection of a closed lifted balance gives the exact original cost $C={}^oC^+-(Y-{}^oY^+)$, a strong submartingale under the stated hypotheses. It is increasing precisely when $C^+_{t-}\le C_t\le C^+_t$ simultaneously. Common elementary approximation identifies the projected trading gain without requiring one-sided limits of $\varphi$. For a common lifted pair, the resulting representation uses the same integrand and cost under the reference probability and the specified equivalent pricing probabilities.
+
+Further discussion, analytical examples, filtering applications and reproducible simulation experiments are available in the \href{https://github.com/mnabdelghani/udmd-public/blob/main/output/pdfs/supplement.pdf}{publicly accessible supplement}.
+
+\section*{Acknowledgments}
+Supported by the Natural Sciences and Engineering Research Council of Canada (NSERC), Grant RGPIN-2025-04808. The views expressed are the authors' and do not represent Wells Fargo or its affiliates. The authors declare no competing interests. AI tools (GPT 6 Astra and Fable 5.2, with Codex for the public package) assisted with mathematical exploration, references checks, software development as par of the supplement, and \LaTeX{} preparation. The authors retain responsibility for the content.
+
+\section*{Data availability}
+No empirical data were used in this theoretical note.
+
+\bibliographystyle{tfq} \bibliography{udmd}
+
+\end{document}
