@@ -6,10 +6,12 @@ No final journal submission has been made.
 
 ## Selected manuscript
 
-The active main source is byte-for-byte the author-supplied version reviewed on
-3 December, SHA-256
+The author-supplied version reviewed on 3 December was restored with SHA-256
 `b45ce61e6d00be8e5e3bc65e9ee611620681d7f286740d85c0fe798b3846017c`.
-It compiles to 11 pages. Its original wording, declarations and working-draft
+On 4 December, the existing supplement hyperlink in the conclusion was changed
+to print its full GitHub URL explicitly. This formatting change is the only
+subsequent manuscript change; current file hashes are in the build manifest.
+The paper still compiles to 11 pages. Its wording, declarations and working-draft
 history line have been retained. The matching public supplement is 19 pages.
 The supplement is additional reading, not a journal upload.
 

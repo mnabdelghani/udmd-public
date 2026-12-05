@@ -9,7 +9,7 @@
     "output/figures/udmd_fig_projection.pdf": "af116fead0bfdb8ab49d161eaf893081c4d7737332bf01f1e81fb9f7ea6ffe25",
     "output/figures/udmd_old_filtered_paths.pdf": "ae3bcba6d0eb9cf80721712cd2e2a972a4c11f0e4379be1ce42188169ac69f01",
     "output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.bbl": "971de2ddd93cfbb6e4597fc47650401f09f115ff70ff2ba36beb01c7afdcf09c",
-    "output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf": "f795c2153c4138bcf7c1dc150714ab77c70ef98a7f5d5262a70b4456c3644b0e",
+    "output/pdfs/Abdelghani_Melnikov_2026_UDMD_short.pdf": "225a8e64051726315032fd0ae041252070c66366b219a22fcea409ede9aa1a6b",
     "output/pdfs/supplement.bbl": "345f6dc0e16a6e1faf6793e0333e22ca608d22fc43a5981c43df5abbb640fa85",
     "output/pdfs/supplement.pdf": "19bea4e048906001f25a2317ac6add0553ba775ff6ca7669bcdbaa6f285c32cc",
     "output/tables/exact_examples.tex": "aeaea9fa0a4397a9a0a554caf9b3912f6126c76898974e9cb33af4a45af97736",
@@ -18,7 +18,7 @@
     "output/tables/udmd_finite_amplitude_rows.tex": "ed59bb0dcb5a3fcaa1de053c0cc5aa5bb200bdf0c265fbe165a51a21e9f5c946",
     "output/tables/udmd_numerical_macros.tex": "4f3da93542ff982f5cf490826e71628e4a40643914471e79b62ab015812d9603",
     "src/preview.py": "4580403aa9f96ac4e3499438bd337b22a981e635455dc56dfd4257fcf484a438",
-    "tex/Abdelghani_Melnikov_2026_UDMD_short.tex": "b45ce61e6d00be8e5e3bc65e9ee611620681d7f286740d85c0fe798b3846017c",
+    "tex/Abdelghani_Melnikov_2026_UDMD_short.tex": "caa7c0ed961c5ef7879290deb96df990ff39f3d99e9768be0acaa159b71fdbfd",
     "tex/authors.tex": "fb15020d68387ddb6fabdc362aa06f17c6e08f4206e9edc2fbbea4dee8e49be8",
     "tex/supplement-discussion.tex": "569a3b6a52fce90d1fcbc7318b81fea7b7758f675596115459294a746041b431",
     "tex/supplement-examples.tex": "bd8fcd2d02ca543f23f3c99d6191ed12996888abbabc490d81ec1b6eecd6bddd",
@@ -29,7 +29,7 @@
     "tex/vendor/interact/interact.cls": "d9603354ce657c9994fd76dbe0b1e539c22d674aad4bc82492b06d94b7cea0b0"
   },
   "output_sha256": {
-    "output/viewer/main_preview.tex": "a5b04357c6fe96fcc411dbae4f42d650f050cbfcb84b3785cb521b19dcb9a8af",
+    "output/viewer/main_preview.tex": "ef8ed3c3c3332495065ff38db97f5f5552c37ff4e701f979034d019615d5f832",
     "output/viewer/supplement_preview.tex": "2b2006f041204de345a60ad67a8e4c5750e941998e8a3f4cc05f808ee6fef039",
     "output/viewer/interact.cls": "d9603354ce657c9994fd76dbe0b1e539c22d674aad4bc82492b06d94b7cea0b0"
   },
